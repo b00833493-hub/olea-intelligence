@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-06T13:25:53.398906+00:00",
+  "generated_at": "2026-12-06T21:51:33.952466+00:00",
   "stats": {
-    "total_signals": 424,
-    "verified_signals": 18,
+    "total_signals": 419,
+    "verified_signals": 17,
     "countries_covered": 30,
     "sources_active": 32,
     "per_country": {
-      "SEN": 53,
-      "NGA": 40,
-      "UGA": 30,
-      "COD": 13,
-      "ZAF": 51,
-      "MOZ": 40,
+      "SEN": 52,
+      "NGA": 41,
+      "UGA": 29,
+      "COD": 12,
+      "ZAF": 55,
+      "MOZ": 36,
       "TZA": 29,
-      "CIV": 32,
-      "BFA": 6,
+      "CIV": 29,
+      "BFA": 7,
       "MDG": 2,
-      "KEN": 42,
-      "GHA": 5,
-      "CMR": 6,
+      "KEN": 44,
+      "GHA": 4,
       "GIN": 1,
-      "ETH": 7,
+      "ETH": 8,
+      "CMR": 4,
       "NER": 1,
       "MLI": 8,
-      "AGO": 13,
-      "BEN": 3,
+      "AGO": 12,
+      "MAR": 22,
+      "BEN": 2,
       "TUN": 4,
       "GAB": 2,
       "DZA": 6,
       "CAF": 2,
-      "RWA": 2,
-      "SLE": 1,
-      "MAR": 21,
+      "RWA": 1,
+      "SLE": 2,
       "BWA": 1,
       "MRT": 1,
       "TGO": 1,
@@ -234,6 +234,70 @@
   ],
   "signals": [
     {
+      "id": "829cfb6769",
+      "title": "Senegal president vows 'solutions' to migration after latest tragedy",
+      "summary": "Senegalese President Bassirou Diomaye Faye visits families in Bargny, a suburb near Dakar, after a migrant pirogue tragedy that left people missing and presumed dead",
+      "country": "SEN",
+      "category": "AUTRE",
+      "severity": 4,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-06T15:16:20+00:00",
+      "lead_source": {
+        "id": "afnews-en",
+        "name": "Africanews",
+        "tier": 2,
+        "url": "http://www.africanews.com/2026/12/06/senegal-president-vows-solutions-to-migration-after-latest-tragedy/"
+      },
+      "confirming_sources": [
+        {
+          "id": "afnews-en",
+          "name": "Africanews",
+          "tier": 2,
+          "url": "http://www.africanews.com/2026/12/06/senegal-president-vows-solutions-to-migration-after-latest-tragedy/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "c5377e879e",
+      "title": "Ataques contra aldeias no centro da Nigéria fazem pelo menos 80 mortos",
+      "summary": "Uma vaga de ataques contra comunidades rurais do estado nigeriano de Plateau provocou pelo menos 80 mortos, segundo um balanço divulgado este domingo pelas autoridades locais e por uma associação juvenil. A violência, alimentada por conflitos fundiários, étnicos e religiosos, agrava o clima de insegurança no país, a seis semanas das eleições presidenciais e legislativas.",
+      "country": "NGA",
+      "category": "AUTRE",
+      "severity": 4,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "pt",
+      "published": "2026-12-06T13:52:49+00:00",
+      "lead_source": {
+        "id": "rfi-pt",
+        "name": "RFI Português",
+        "tier": 1,
+        "url": "https://www.rfi.fr/pt/%C3%A1frica/20261206-ataques-contra-aldeias-no-centro-da-nig%C3%A9ria-fazem-pelo-menos-80-mortos"
+      },
+      "confirming_sources": [
+        {
+          "id": "rfi-pt",
+          "name": "RFI Português",
+          "tier": 1,
+          "url": "https://www.rfi.fr/pt/%C3%A1frica/20261206-ataques-contra-aldeias-no-centro-da-nig%C3%A9ria-fazem-pelo-menos-80-mortos"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
       "id": "fbb9464aef",
       "title": "Senegal: 28 migrants repatriated to Dakar after pirogue tragedy",
       "summary": "Twenty-eight migrants are repatriated to Dakar from Dakhla in Western Sahara as part of an operation to return 3,100 Senegalese nationals following a migrant boat tragedy in Bargny that left several people missing and presumed dead",
@@ -272,8 +336,8 @@
       "country": "SEN",
       "category": "SINISTRE",
       "severity": 4,
-      "credibility": 2,
-      "verified": false,
+      "credibility": 4,
+      "verified": true,
       "theme": null,
       "legal_status": null,
       "regulatory": false,
@@ -293,9 +357,15 @@
           "name": "France 24 Afrique",
           "tier": 1,
           "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261205-s%C3%A9n%C3%A9gal-diomaye-faye-au-chevet-des-familles-apr%C3%A8s-le-drame-de-bargny"
+        },
+        {
+          "id": "afnews-fr",
+          "name": "Africanews FR",
+          "tier": 2,
+          "url": "http://fr.africanews.com/2026/12/06/senegal-diomaye-faye-au-chevet-des-familles-endeuillees-par-le-drame-de-bargny/"
         }
       ],
-      "confirmation_count": 1
+      "confirmation_count": 2
     },
     {
       "id": "e1f52715e6",
@@ -822,38 +892,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "2d5003ad35",
-      "title": "Uganda sets Tuesday state funeral for Jose Chameleone",
-      "summary": "The singer, who died on Tuesday aged 47, will be honoured with a state funeral next Tuesday. President Yoweri Museveni authorised the funeral, saying Chameleone’s music “transcended borders” and brought people together.",
-      "country": "UGA",
-      "category": "SANTE",
-      "severity": 4,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-03T14:27:05+00:00",
-      "lead_source": {
-        "id": "afnews-en",
-        "name": "Africanews",
-        "tier": 2,
-        "url": "http://www.africanews.com/2026/12/03/uganda-sets-tuesday-state-funeral-for-jose-chameleone/"
-      },
-      "confirming_sources": [
-        {
-          "id": "afnews-en",
-          "name": "Africanews",
-          "tier": 2,
-          "url": "http://www.africanews.com/2026/12/03/uganda-sets-tuesday-state-funeral-for-jose-chameleone/"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "b8183d30b7",
       "title": "Man Killed By Mob While Hunting Grasshoppers in Kisoro",
       "summary": "[Nile Post] Police in Kisoro District are investigating the killing of a 24-year-old man who was reportedly beaten to death by a mob while catching grasshoppers in Rukundo Town Council.",
@@ -1048,6 +1086,38 @@
       "confirmation_count": 1
     },
     {
+      "id": "fb4ea994e6",
+      "title": "Experts Call for Stronger Emergency Care Services",
+      "summary": "[Daily News] Kilimanjaro -- HEALTH experts have called for stronger emergency and critical care services in health facilities to improve the management of life-threatening conditions and prevent avoidable deaths.",
+      "country": "TZA",
+      "category": "AUTRE",
+      "severity": 4,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-11-26T11:08:41+00:00",
+      "lead_source": {
+        "id": "aa-tza",
+        "name": "AllAfrica · Tanzanie",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202611260306.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-tza",
+          "name": "AllAfrica · Tanzanie",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202611260306.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
       "id": "0871407ed3",
       "title": "Ivory Coast Raises 110 Billion CFA Francs On the Umoa Market",
       "summary": "[Daba Finance] Côte d'Ivoire successfully raised 110 billion CFA francs on the West African Monetary Union (UMOA) government securities market. This major financial transaction took place on Tuesday, November 24, 2026. It enabled the country to raise the equivalent of 187 million U.S. dollars. This initiative reaffirms Côte d'Ivoire's position as a major player in regional financing.",
@@ -1215,6 +1285,40 @@
           "name": "BBC Africa",
           "tier": 1,
           "url": "https://www.bbc.co.uk/sounds/play/p0pjwj3t?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "aad40f5b5f",
+      "title": "‘I lost everything’ — 2,000 displaced as fire destroys 500 homes in Witsands",
+      "summary": "An overnight wind-driven fire at the Witsands informal settlement in Atlantis has destroyed an estimated 500 structures and left roughly 2,000 people displaced. As City of Cape Town officials and humanitarian teams such as Gift of the Givers mobilise urgent aid on the ground, survivors describe how they lost everything in minutes.",
+      "country": "ZAF",
+      "category": "SINISTRE",
+      "severity": 3,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [
+        "PROPERTY"
+      ],
+      "lang": "en",
+      "published": "2026-12-06T16:57:24+00:00",
+      "lead_source": {
+        "id": "daily-mav",
+        "name": "Daily Maverick",
+        "tier": 2,
+        "url": "https://www.dailymaverick.co.za/article/2026-12-06-i-lost-everything-2000-displaced-as-fire-destroys-500-homes-in-witsands/"
+      },
+      "confirming_sources": [
+        {
+          "id": "daily-mav",
+          "name": "Daily Maverick",
+          "tier": 2,
+          "url": "https://www.dailymaverick.co.za/article/2026-12-06-i-lost-everything-2000-displaced-as-fire-destroys-500-homes-in-witsands/"
         }
       ],
       "confirmation_count": 1
@@ -1569,40 +1673,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "8c3e2f33eb",
-      "title": "Kwara Farmers Cry Out Over Repeated Attacks By Suspected Herdsmen",
-      "summary": "[Leadership] Farmers in Asa Local Government Area of Kwara State have raised the alarm over renewed attacks on agricultural investments in their communities, accusing suspected herdsmen of repeatedly destroying farming equipment and productive facilities.",
-      "country": "NGA",
-      "category": "POLITIQUE",
-      "severity": 3,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [
-        "AGRICULTURE"
-      ],
-      "lang": "en",
-      "published": "2026-12-04T09:42:14+00:00",
-      "lead_source": {
-        "id": "aa-nga",
-        "name": "AllAfrica · Nigeria",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612040196.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-nga",
-          "name": "AllAfrica · Nigeria",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612040196.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "107d72ea16",
       "title": "Parliament Bus Attacked in Bugiri",
       "summary": "[Nile Post] A Parliament bus carrying MPs and staff headed to the EAC Inter-Parliamentary Games was today pelted with stones in Bugiri.",
@@ -1701,44 +1771,6 @@
         }
       ],
       "confirmation_count": 1
-    },
-    {
-      "id": "15585d6240",
-      "title": "Land, Power and the Unfinished Promise of South Africa's Future",
-      "summary": "[Daily Maverick] Land reform that supports cohesion must also accommodate the non-economic meanings of land and build land-based citizenship within the enduring framework of the Constitution.",
-      "country": "ZAF",
-      "category": "ECONOMIE",
-      "severity": 3,
-      "credibility": 4,
-      "verified": true,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-04T05:02:26+00:00",
-      "lead_source": {
-        "id": "aa-zaf",
-        "name": "AllAfrica · Afrique du Sud",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612040017.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-zaf",
-          "name": "AllAfrica · Afrique du Sud",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612040017.html"
-        },
-        {
-          "id": "daily-mav",
-          "name": "Daily Maverick",
-          "tier": 2,
-          "url": "https://www.dailymaverick.co.za/article/2026-12-04-land-power-and-the-unfinished-promise-of-south-africas-future/"
-        }
-      ],
-      "confirmation_count": 2
     },
     {
       "id": "3a3f3f7aa0",
@@ -1879,38 +1911,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "9b4a18b580",
-      "title": "RDC : le régulateur des télécoms « quitte la présidence » et s’offre une nouvelle gouvernance",
-      "summary": "La République démocratique du Congo poursuit la réorganisation de son secteur des télécommunications avec la mise en place des organes dirigeants de l’Autorité de régulation des postes, des télécommunications et des technologies de l’information et de la communication (ARPTIC). Par une ordonnance présidentielle signée par le président Félix-Antoine Tshisekedi Tshilombo et lue vendredi 4 décembre…",
-      "country": "COD",
-      "category": "REGULATION",
-      "severity": 2,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": true,
-      "fdi": false,
-      "sectors": [],
-      "lang": "fr",
-      "published": "2026-12-06T07:19:08+00:00",
-      "lead_source": {
-        "id": "financ-afr",
-        "name": "Financial Afrik",
-        "tier": 2,
-        "url": "https://www.financialafrik.com/2026/12/06/rdc-le-regulateur-des-telecoms-quitte-la-presidence-et-soffre-une-nouvelle-gouvernance/"
-      },
-      "confirming_sources": [
-        {
-          "id": "financ-afr",
-          "name": "Financial Afrik",
-          "tier": 2,
-          "url": "https://www.financialafrik.com/2026/12/06/rdc-le-regulateur-des-telecoms-quitte-la-presidence-et-soffre-une-nouvelle-gouvernance/"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "3054c611df",
       "title": "Mozambique: BCI and AfDB sign agreement to support up to US$120 million in trade",
       "summary": "Banco Comercial e de Investimentos (BCI) and the African Development Bank (AfDB) signed an international trade finance transaction guarantee agreement in Maputo on Wednesday (2 December), providing US$20 million in guarantees, with coverage of up to 100% for international confirming banks on eligible transactions issued by BCI. The instrument has the potential to facilitate trade…\nSource",
@@ -2034,70 +2034,6 @@
           "name": "RFI Afrique",
           "tier": 1,
           "url": "https://www.rfi.fr/fr/afrique/20261205-rdc-l-op%C3%A9ration-de-recensement-pour-%C3%A9tablir-des-cartes-d-identit%C3%A9-commence-%C3%A0-kinshasa-en-d%C3%A9cembre"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "0982432325",
-      "title": "Cameroun : l’Etat prévoit un déficit budgétaire d’environ 1,6 milliard USD en 2027",
-      "summary": "Le déficit budgétaire du Cameroun devrait atteindre 948,8 milliards de FCFA (environ 1,6 milliard USD) en 2027, contre 631 milliards de FCFA (environ 1,04 milliard USD) en 2026. Cette hausse de 50,4% accompagne un budget global projeté à 9.732,2 milliards de FCFA (16,1 milliards USD), en progression de 10,4%. Les dépenses du budget général grimpent…",
-      "country": "CMR",
-      "category": "AUTRE",
-      "severity": 2,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "fr",
-      "published": "2026-12-05T06:15:47+00:00",
-      "lead_source": {
-        "id": "financ-afr",
-        "name": "Financial Afrik",
-        "tier": 2,
-        "url": "https://www.financialafrik.com/2026/12/05/cameroun-letat-prevoit-un-deficit-budgetaire-denviron-16-milliard-usd-en-2027/"
-      },
-      "confirming_sources": [
-        {
-          "id": "financ-afr",
-          "name": "Financial Afrik",
-          "tier": 2,
-          "url": "https://www.financialafrik.com/2026/12/05/cameroun-letat-prevoit-un-deficit-budgetaire-denviron-16-milliard-usd-en-2027/"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "7c372297e4",
-      "title": "Mozambique : après la Chine, Maputo négocie un réaménagement de sa dette avec le Club de Paris",
-      "summary": "Le Mozambique franchit une nouvelle étape dans le traitement de sa dette souveraine. La ministre des Finances, Carla Loveira, a annoncé, vendredi 4 décembre 2026, la conclusion des négociations avec la Chine sur le rééchelonnement de la dette bilatérale et l’avancement des discussions avec les créanciers du Club de Paris. Cette annonce intervient alors qu’une…",
-      "country": "MOZ",
-      "category": "ECONOMIE",
-      "severity": 2,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "fr",
-      "published": "2026-12-04T18:03:27+00:00",
-      "lead_source": {
-        "id": "financ-afr",
-        "name": "Financial Afrik",
-        "tier": 2,
-        "url": "https://www.financialafrik.com/2026/12/04/mozambique-apres-la-chine-maputo-negocie-un-reamenagement-de-sa-dette-avec-le-club-de-paris/"
-      },
-      "confirming_sources": [
-        {
-          "id": "financ-afr",
-          "name": "Financial Afrik",
-          "tier": 2,
-          "url": "https://www.financialafrik.com/2026/12/04/mozambique-apres-la-chine-maputo-negocie-un-reamenagement-de-sa-dette-avec-le-club-de-paris/"
         }
       ],
       "confirmation_count": 1
@@ -2525,6 +2461,41 @@
       "confirmation_count": 1
     },
     {
+      "id": "dd4209ff12",
+      "title": "Shipping, refining, and a deal with Dangote: Djibouti ports get ready to play in the big league",
+      "summary": "Djibouti’s ports are flourishing despite the region’s geopolitical and security turmoil, says DPFZA chairman Aboubaker Omar Hadi, who has signed a $660m partnership with Ethiopia and Dangote to build a game-changer oil terminal and pipeline.",
+      "country": "ETH",
+      "category": "INFRASTRUCTURE",
+      "severity": 2,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [
+        "MARINE_TRANSPORT",
+        "ENERGY"
+      ],
+      "lang": "en",
+      "published": "2026-12-04T09:30:00+00:00",
+      "lead_source": {
+        "id": "africa-rep",
+        "name": "The Africa Report",
+        "tier": 2,
+        "url": "https://www.theafricareport.com/438513/shipping-refining-and-a-deal-with-dangote-djibouti-ports-gets-ready-to-play-in-the-big-league/"
+      },
+      "confirming_sources": [
+        {
+          "id": "africa-rep",
+          "name": "The Africa Report",
+          "tier": 2,
+          "url": "https://www.theafricareport.com/438513/shipping-refining-and-a-deal-with-dangote-djibouti-ports-gets-ready-to-play-in-the-big-league/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
       "id": "d0b140f261",
       "title": "Cameroun : l'OIM met fin à son aide aux personnes expulsées par les USA",
       "summary": "L'agence des Nations unies chargée des migrations a annoncé qu'elle cesserait d'apporter son soutien aux personnes expulsées des États-Unis vers le Cameroun, pays qu'elle a critiqué pour avoir privé les migrants de leurs \"droits fondamentaux et de conditions de vie décentes\".",
@@ -2689,44 +2660,6 @@
       "confirmation_count": 7
     },
     {
-      "id": "13038e0254",
-      "title": "Joburg's Water Restrictions Aren't Being Enforced While JMPD, Joburg Water At Odds",
-      "summary": "[Daily Maverick] Twelve days into level 2 restrictions, bylaws are unpoliced after a disagreement over enforcement responsibilities between Johannesburg Water and the JMPD.",
-      "country": "ZAF",
-      "category": "AUTRE",
-      "severity": 2,
-      "credibility": 4,
-      "verified": true,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-04T05:47:49+00:00",
-      "lead_source": {
-        "id": "aa-zaf",
-        "name": "AllAfrica · Afrique du Sud",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612040053.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-zaf",
-          "name": "AllAfrica · Afrique du Sud",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612040053.html"
-        },
-        {
-          "id": "daily-mav",
-          "name": "Daily Maverick",
-          "tier": 2,
-          "url": "https://www.dailymaverick.co.za/article/2026-12-03-joburgs-water-restrictions-arent-being-enforced-while-jmpd-joburg-water-at-odds/"
-        }
-      ],
-      "confirmation_count": 2
-    },
-    {
       "id": "2b723b53f8",
       "title": "Foot-and-Mouth Disease - Six-Monthly Cattle Vaccinations Announced",
       "summary": "[GroundUp] New cases reported in Makhanda",
@@ -2820,6 +2753,38 @@
           "name": "AllAfrica · Kenya",
           "tier": 2,
           "url": "https://allafrica.com/stories/202612040026.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "15585d6240",
+      "title": "Land, Power and the Unfinished Promise of South Africa's Future",
+      "summary": "[Daily Maverick] Land reform that supports cohesion must also accommodate the non-economic meanings of land and build land-based citizenship within the enduring framework of the Constitution.",
+      "country": "ZAF",
+      "category": "ECONOMIE",
+      "severity": 2,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-04T05:02:26+00:00",
+      "lead_source": {
+        "id": "aa-zaf",
+        "name": "AllAfrica · Afrique du Sud",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612040017.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-zaf",
+          "name": "AllAfrica · Afrique du Sud",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612040017.html"
         }
       ],
       "confirmation_count": 1
@@ -4015,6 +3980,205 @@
       "confirmation_count": 1
     },
     {
+      "id": "17044260db",
+      "title": "South Africa's Transnet declares force majeure after cybersecurity incident",
+      "summary": "Dec 6 (Reuters) - South Africa’s state-owned logistics operator Transnet Port Terminals declared force majeure on Sunday after a cybersecurity incident led to the precautionary isolation of one of its terminal operating systems.",
+      "country": "ZAF",
+      "category": "INFRASTRUCTURE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [
+        "CYBER",
+        "MARINE_TRANSPORT"
+      ],
+      "lang": "en",
+      "published": "2026-12-06T21:42:08+00:00",
+      "lead_source": {
+        "id": "daily-mav",
+        "name": "Daily Maverick",
+        "tier": 2,
+        "url": "https://www.dailymaverick.co.za/article/2026-12-06-south-africas-transnet-declares-force-majeure-after-cybersecurity-incident/"
+      },
+      "confirming_sources": [
+        {
+          "id": "daily-mav",
+          "name": "Daily Maverick",
+          "tier": 2,
+          "url": "https://www.dailymaverick.co.za/article/2026-12-06-south-africas-transnet-declares-force-majeure-after-cybersecurity-incident/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "b479294bc5",
+      "title": "Forget a communist rebirth — SA’s real crisis is unexamined neoliberal orthodoxy",
+      "summary": "South Africa’s economic orthodoxy rests on unexamined neoliberalism, not a communist revival. Breaking free requires a left-led housing and infrastructure drive – and an SACP reckoning with its ANC compromises.",
+      "country": "ZAF",
+      "category": "ECONOMIE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-06T20:53:54+00:00",
+      "lead_source": {
+        "id": "daily-mav",
+        "name": "Daily Maverick",
+        "tier": 2,
+        "url": "https://www.dailymaverick.co.za/opinionista/2026-12-06-forget-a-communist-rebirth-sas-real-crisis-is-unexamined-neoliberal-orthodoxy/"
+      },
+      "confirming_sources": [
+        {
+          "id": "daily-mav",
+          "name": "Daily Maverick",
+          "tier": 2,
+          "url": "https://www.dailymaverick.co.za/opinionista/2026-12-06-forget-a-communist-rebirth-sas-real-crisis-is-unexamined-neoliberal-orthodoxy/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "99a42ec63b",
+      "title": "OUR CITY NEWS: Huge Joburg data centre plan sparks opposition as residents fear infrastructure strain",
+      "summary": "Citing risks to water, electricity, biodiversity and special-needs education – on top of noise and inadequate consultation concerns – local schools, residents and environmental advocates have lined up against the proposed 58,000-square-metre data centre in Chartwell, north of Johannesburg.",
+      "country": "ZAF",
+      "category": "INFRASTRUCTURE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [
+        "ENERGY"
+      ],
+      "lang": "en",
+      "published": "2026-12-06T19:58:15+00:00",
+      "lead_source": {
+        "id": "daily-mav",
+        "name": "Daily Maverick",
+        "tier": 2,
+        "url": "https://www.dailymaverick.co.za/article/2026-12-06-huge-joburg-data-centre-plan-sparks-opposition-as-residents-fear-infrastructure-strain/"
+      },
+      "confirming_sources": [
+        {
+          "id": "daily-mav",
+          "name": "Daily Maverick",
+          "tier": 2,
+          "url": "https://www.dailymaverick.co.za/article/2026-12-06-huge-joburg-data-centre-plan-sparks-opposition-as-residents-fear-infrastructure-strain/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "318793aefa",
+      "title": "ANALYSIS: The ANC is losing its grip — and South African politics is changing",
+      "summary": "The future of the national coalition no longer looks as secure as it did just two months ago, it is uncertain that the coalitions in the major metros will last for very long, it may now be more feasible than it had previously been for MK to be folded back into the ANC, and, the ANC’s succession debate is more uncertain than ever before.",
+      "country": "ZAF",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-06T19:48:44+00:00",
+      "lead_source": {
+        "id": "daily-mav",
+        "name": "Daily Maverick",
+        "tier": 2,
+        "url": "https://www.dailymaverick.co.za/article/2026-12-06-the-anc-is-losing-its-grip-and-south-african-politics-is-changing/"
+      },
+      "confirming_sources": [
+        {
+          "id": "daily-mav",
+          "name": "Daily Maverick",
+          "tier": 2,
+          "url": "https://www.dailymaverick.co.za/article/2026-12-06-the-anc-is-losing-its-grip-and-south-african-politics-is-changing/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "5c9eedc066",
+      "title": "«Donnez-nous des visas!»: des Sénégalais réclament des procédures moins opaques pour accéder à l’UE",
+      "summary": "Des centaines de personnes ont marché dimanche 6 décembre à Dakar pour réclamer un meilleur accès aux visas pour l'Union européenne. Malgré le plaidoyer des associations, les procédures restent opaques, compliquées et se soldent très souvent par des refus. Un parcours qui décourage de nombreux Sénégalais et d'autres Africains, qui préfèrent alors prendre la dangereuse route meurtrière des pirogues vers les Canaries, au cours de laquelle des centaines de personnes ont péri…",
+      "country": "SEN",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [
+        "CONSTRUCTION"
+      ],
+      "lang": "fr",
+      "published": "2026-12-06T18:18:18+00:00",
+      "lead_source": {
+        "id": "rfi-afr",
+        "name": "RFI Afrique",
+        "tier": 1,
+        "url": "https://www.rfi.fr/fr/afrique/20261206-donnez-nous-des-visas-des-s%C3%A9n%C3%A9galais-r%C3%A9clament-des-proc%C3%A9dures-moins-opaques-pour-acc%C3%A9der-%C3%A0-l-ue"
+      },
+      "confirming_sources": [
+        {
+          "id": "rfi-afr",
+          "name": "RFI Afrique",
+          "tier": 1,
+          "url": "https://www.rfi.fr/fr/afrique/20261206-donnez-nous-des-visas-des-s%C3%A9n%C3%A9galais-r%C3%A9clament-des-proc%C3%A9dures-moins-opaques-pour-acc%C3%A9der-%C3%A0-l-ue"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "e354aadf91",
+      "title": "Maroc : au Festival Zamane, les chants de l’Ahidous font vivre la mémoire des oasis",
+      "summary": "Pour sa cinquième édition, le festival de M'Hamid El Ghizlane réunit plus de 150 musiciens d'Ahidous, tradition amazighe transmise à l'oral. Il inaugure aussi un centre culturel et plante des arbres pour protéger l'oasis.",
+      "country": "MAR",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2026-12-06T16:21:34+00:00",
+      "lead_source": {
+        "id": "afnews-fr",
+        "name": "Africanews FR",
+        "tier": 2,
+        "url": "http://fr.africanews.com/2026/12/06/maroc-au-festival-zamane-les-chants-de-lahidous-font-vivre-la-memoire-des-oasis/"
+      },
+      "confirming_sources": [
+        {
+          "id": "afnews-fr",
+          "name": "Africanews FR",
+          "tier": 2,
+          "url": "http://fr.africanews.com/2026/12/06/maroc-au-festival-zamane-les-chants-de-lahidous-font-vivre-la-memoire-des-oasis/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
       "id": "01d0f4f64c",
       "title": "WATER ACCESS: Tapping groundwater as ‘essential lifeline’ to strengthen water security in Joburg’s informal settlements",
       "summary": "Bridging academia and public service, a team led by Wits geoscientists is implementing a Johannesburg Water pilot to develop local aquifers as a safe water source for underserved communities.",
@@ -4042,6 +4206,38 @@
           "name": "Daily Maverick",
           "tier": 2,
           "url": "https://www.dailymaverick.co.za/article/2026-12-06-tapping-groundwater-as-essential-lifeline-to-strengthen-water-security-in-joburgs-informal-settlements/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "69f5c0f70b",
+      "title": "Angola: Polícia reprime protesto pela integração de candidatos na função pública",
+      "summary": "A Polícia Nacional angolana dispersou, este sábado, 5 de Dezembro, em Luanda, uma manifestação pacífica de candidatos aprovados num concurso público que reivindicam a sua integração na função pública. O protesto, que contou com a participação de estudantes em solidariedade com os candidatos, foi marcado por agressões, disparos e detenções, segundo o Movimento dos Estudantes Angolanos (MEA). Os detidos foram libertados horas depois.",
+      "country": "AGO",
+      "category": "POLITIQUE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "pt",
+      "published": "2026-12-06T13:41:48+00:00",
+      "lead_source": {
+        "id": "rfi-pt",
+        "name": "RFI Português",
+        "tier": 1,
+        "url": "https://www.rfi.fr/pt/%C3%A1frica-lus%C3%B3fona/20261206-angola-pol%C3%ADcia-reprime-protesto-pela-integra%C3%A7%C3%A3o-de-candidatos-na-fun%C3%A7%C3%A3o-p%C3%BAblica"
+      },
+      "confirming_sources": [
+        {
+          "id": "rfi-pt",
+          "name": "RFI Português",
+          "tier": 1,
+          "url": "https://www.rfi.fr/pt/%C3%A1frica-lus%C3%B3fona/20261206-angola-pol%C3%ADcia-reprime-protesto-pela-integra%C3%A7%C3%A3o-de-candidatos-na-fun%C3%A7%C3%A3o-p%C3%BAblica"
         }
       ],
       "confirmation_count": 1
@@ -4145,38 +4341,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "8260688280",
-      "title": "Israel Adesanya loses to Roman Kopylov on return to UFC Fight Night",
-      "summary": "Russia's Kopylov defeated Nigerian-New Zealander Adesanya 48-47, 49-46, 48-47 during the main event in Riyadh.",
-      "country": "NGA",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-06T09:54:37+00:00",
-      "lead_source": {
-        "id": "aljazeera",
-        "name": "Al Jazeera",
-        "tier": 1,
-        "url": "https://www.aljazeera.com/sports/2026/12/6/israel-adesanya-loses-to-roman-kopylov-on-return-to-ufc-fight-night?traffic_source=rss"
-      },
-      "confirming_sources": [
-        {
-          "id": "aljazeera",
-          "name": "Al Jazeera",
-          "tier": 1,
-          "url": "https://www.aljazeera.com/sports/2026/12/6/israel-adesanya-loses-to-roman-kopylov-on-return-to-ufc-fight-night?traffic_source=rss"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "21439288e4",
       "title": "Congélation d'ovocytes en Tunisie: médecins et associations féministes réclament un changement de la loi",
       "summary": "En Tunisie, la congélation d'ovocytes est réglementée par une loi depuis 2001. Mais elle n'autorise la procédure que dans le cadre marital, sauf en cas d'exception médicale comme le cancer ou l'endométriose. Face aux changements sociétaux, les médecins et associations féministes réclament un changement de la loi.",
@@ -4209,10 +4373,10 @@
       "confirmation_count": 1
     },
     {
-      "id": "900dbbc617",
-      "title": "Cameroun : les recettes non pétrolières atteignent 62,6% des objectifs à fin août 2026",
-      "summary": "Au 30 août 2026, sur une prévision annuelle de 3.168,5 milliards de FCFA (environ 5,23 milliards USD) le Cameroun avait mobilisé 1.983,5 milliards de FCFA (près de 3,3 milliards USD) de recettes non pétrolières. Ce qui représente un taux de réalisation s’établit ainsi à 62,6%, selon les données de suivi budgétaire communiquées par les autorités…",
-      "country": "CMR",
+      "id": "f807097326",
+      "title": "Nigeria 2027: Tompolo’s band of northern foot soldiers for Tinubu",
+      "summary": "Former Niger Delta militant leader Government Ekpemupolo, popularly known as Tompolo, is expanding his political mobilisation beyond his home region, recruiting grassroots operatives across northern Nigeria to help secure President Bola Tinubu’s reelection in 2027.",
+      "country": "NGA",
       "category": "AUTRE",
       "severity": 1,
       "credibility": 2,
@@ -4222,52 +4386,20 @@
       "regulatory": false,
       "fdi": false,
       "sectors": [],
-      "lang": "fr",
-      "published": "2026-12-06T07:49:00+00:00",
+      "lang": "en",
+      "published": "2026-12-06T08:00:00+00:00",
       "lead_source": {
-        "id": "financ-afr",
-        "name": "Financial Afrik",
+        "id": "africa-rep",
+        "name": "The Africa Report",
         "tier": 2,
-        "url": "https://www.financialafrik.com/2026/12/06/cameroun-les-recettes-non-petrolieres-atteignent-626-des-objectifs-a-fin-aout-2026/"
+        "url": "https://www.theafricareport.com/438312/nigeria-2027-tompolos-band-of-northern-foot-soldiers-for-tinubu/"
       },
       "confirming_sources": [
         {
-          "id": "financ-afr",
-          "name": "Financial Afrik",
+          "id": "africa-rep",
+          "name": "The Africa Report",
           "tier": 2,
-          "url": "https://www.financialafrik.com/2026/12/06/cameroun-les-recettes-non-petrolieres-atteignent-626-des-objectifs-a-fin-aout-2026/"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "6cd59b686f",
-      "title": "Mozambique : 35 millions USD pour étendre les réseaux mobiles et déployer la 5G dans les capitales provinciales",
-      "summary": "L’Institut national des communications du Mozambique (INCM), l’autorité de régulation des télécommunications, prévoit d’investir 35 millions de dollars dans de nouvelles infrastructures afin d’améliorer la couverture des réseaux mobiles à travers le pays. Ce programme vise à élargir l’accès aux services numériques et à réduire les zones insuffisamment couvertes. À l’horizon 2030, l’institution entend étendre…",
-      "country": "MOZ",
-      "category": "REGULATION",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "fr",
-      "published": "2026-12-06T07:14:48+00:00",
-      "lead_source": {
-        "id": "financ-afr",
-        "name": "Financial Afrik",
-        "tier": 2,
-        "url": "https://www.financialafrik.com/2026/12/06/mozambique-35-millions-usd-pour-etendre-les-reseaux-mobiles-et-deployer-la-5g-dans-les-capitales-provinciales/"
-      },
-      "confirming_sources": [
-        {
-          "id": "financ-afr",
-          "name": "Financial Afrik",
-          "tier": 2,
-          "url": "https://www.financialafrik.com/2026/12/06/mozambique-35-millions-usd-pour-etendre-les-reseaux-mobiles-et-deployer-la-5g-dans-les-capitales-provinciales/"
+          "url": "https://www.theafricareport.com/438312/nigeria-2027-tompolos-band-of-northern-foot-soldiers-for-tinubu/"
         }
       ],
       "confirmation_count": 1
@@ -4531,40 +4663,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "7fff37dccc",
-      "title": "Épouse, famille, ex-préfets, ambassadeurs, directeurs de cabinet : la puissante galaxie de Rodolphe Saadé à la conquête de l’Afrique (Enquête)",
-      "summary": "Maître des mers, Rodolphe Saadé veut désormais jouer dans la cour des grands patrons de médias internationaux. Après avoir constitué en France un empire audiovisuel et éditorial en moins de cinq ans, le président-directeur général de CMA CGM prépare son offensive sur l’Afrique francophone, avec Abidjan comme tête de pont. Autour de l’armateur franco-libanais gravite…",
-      "country": "CIV",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [
-        "CONSTRUCTION"
-      ],
-      "lang": "fr",
-      "published": "2026-12-05T22:02:35+00:00",
-      "lead_source": {
-        "id": "financ-afr",
-        "name": "Financial Afrik",
-        "tier": 2,
-        "url": "https://www.financialafrik.com/2026/12/05/epouse-famille-ex-prefets-ambassadeurs-directeurs-de-cabinet-la-puissante-galaxie-de-rodolphe-saade-a-la-conquete-de-lafrique-enquete/"
-      },
-      "confirming_sources": [
-        {
-          "id": "financ-afr",
-          "name": "Financial Afrik",
-          "tier": 2,
-          "url": "https://www.financialafrik.com/2026/12/05/epouse-famille-ex-prefets-ambassadeurs-directeurs-de-cabinet-la-puissante-galaxie-de-rodolphe-saade-a-la-conquete-de-lafrique-enquete/"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "0d8eba01ab",
       "title": "Un an après l'accord de paix entre le Rwanda et la RDC, les combats se poursuivent dans l'Est",
       "summary": "Un an après sa signature, où en est l'accord de paix entre le Rwanda et la RDC ? Le 4 décembre 2025, Félix Tshisekedi et Paul Kagame réaffirmaient à Washington, sous l'impulsion de Donald Trump, leur engagement à mettre fin au conflit dans l'est de la République démocratique du Congo. Mais douze mois plus tard, les combats se poursuivent dans l'est du pays. Alors, que reste-t-il de cet accord ?",
@@ -4624,38 +4722,6 @@
           "name": "AllAfrica · Nigeria",
           "tier": 2,
           "url": "https://allafrica.com/stories/202612050083.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "f2b7ecb85b",
-      "title": "Réassurance : Hawa Aw prend les commandes d’AVENI-RE",
-      "summary": "Le Conseil d’administration d’AVENI-RE, réuni le 3 décembre 2026 à Abidjan, a porté Hawa Aw à la direction générale de la compagnie de réassurance. Précédemment directrice générale adjointe, cette actuaire de formation, rompue aux métiers de la finance et du développement commercial, accède aux commandes du réassureur au terme de douze années d’ascension interne. Dans…",
-      "country": "CIV",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": "REASSURANCE",
-      "legal_status": null,
-      "regulatory": true,
-      "fdi": false,
-      "sectors": [],
-      "lang": "fr",
-      "published": "2026-12-05T15:42:43+00:00",
-      "lead_source": {
-        "id": "financ-afr",
-        "name": "Financial Afrik",
-        "tier": 2,
-        "url": "https://www.financialafrik.com/2026/12/05/reassurance-hawa-aw-prend-les-commandes-daveni-re/"
-      },
-      "confirming_sources": [
-        {
-          "id": "financ-afr",
-          "name": "Financial Afrik",
-          "tier": 2,
-          "url": "https://www.financialafrik.com/2026/12/05/reassurance-hawa-aw-prend-les-commandes-daveni-re/"
         }
       ],
       "confirmation_count": 1
@@ -4985,72 +5051,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "dd5c812168",
-      "title": "La quotidienne des marchés financiers africains : Sonatel sonne la révolte à la BRVM, Dangote Refinery chahutée",
-      "summary": "Hebdo des Bourses — samedi 5 décembre 2026 Semaine du 30 novembre au 4 décembre • À surveiller du 7 au 11 décembre Toute la finance africaine Acheter la rumeur, vendre l’information Sonatel porte le rebond de la BRVM. La Société nationale des télécommunications du Sénégal (Sonatel, SNTS) termine le 4 décembre à 4 100…",
-      "country": "SEN",
-      "category": "ECONOMIE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [
-        "ENERGY"
-      ],
-      "lang": "fr",
-      "published": "2026-12-05T09:26:09+00:00",
-      "lead_source": {
-        "id": "financ-afr",
-        "name": "Financial Afrik",
-        "tier": 2,
-        "url": "https://www.financialafrik.com/2026/12/05/la-quotidienne-des-marches-financiers-africains-sonatel-sonne-la-revolte-a-la-brvm-dangote-refinery-chahutee/"
-      },
-      "confirming_sources": [
-        {
-          "id": "financ-afr",
-          "name": "Financial Afrik",
-          "tier": 2,
-          "url": "https://www.financialafrik.com/2026/12/05/la-quotidienne-des-marches-financiers-africains-sonatel-sonne-la-revolte-a-la-brvm-dangote-refinery-chahutee/"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "79336f049b",
-      "title": "Serge Akl : « Avec le PND 2026-2030, l’État confie au secteur privé 70 % des investissements prévus »",
-      "summary": "Présente depuis plus d’un siècle en Côte d’Ivoire, la communauté d’affaires libanaise accompagne les mutations de l’économie ivoirienne, du commerce à l’industrie. Entre diversification des investissements, transformation locale des matières premières et nouvelles ambitions industrielles à l’horizon 2030, Serge Akl, Directeur Général de la Chambre de commerce et d’industrie libanaise de Côte d’Ivoire dans cette…",
-      "country": "CIV",
-      "category": "ECONOMIE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "fr",
-      "published": "2026-12-05T08:57:10+00:00",
-      "lead_source": {
-        "id": "financ-afr",
-        "name": "Financial Afrik",
-        "tier": 2,
-        "url": "https://www.financialafrik.com/2026/12/05/serge-akl-avec-le-pnd-2026-2030-letat-confie-au-secteur-prive-70-des-investissements-prevus/"
-      },
-      "confirming_sources": [
-        {
-          "id": "financ-afr",
-          "name": "Financial Afrik",
-          "tier": 2,
-          "url": "https://www.financialafrik.com/2026/12/05/serge-akl-avec-le-pnd-2026-2030-letat-confie-au-secteur-prive-70-des-investissements-prevus/"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "5d0619ee1e",
       "title": "Palmarès 2026 des villes africaines, dette sénégalaise, Espagne-Maroc… Les 5 infos qu’il ne fallait pas manquer",
       "summary": "Cette semaine, le Brief de Jeune Afrique dévoile le palmarès 2026 des 30 villes les plus attractives d’Afrique, décrypte les derniers jalons qui rapprochent le Sénégal d’un feu vert du FMI, s’interroge sur l’avenir des relations entre l’Espagne et le Maroc après la victoire de la droite, revient sur les derniers arbitrages au sein du RHDP d’Alassane Ouattara et raconte les coulisses de la rencontre secrète entre Félix Tshisekedi et Martin Fayulu à Oyo.",
@@ -5277,40 +5277,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "df7ed43320",
-      "title": "Douanes : le Bénin affirme son ambition de hub commercial régional",
-      "summary": "Cotonou a abrité, du 1er au 3 décembre 2026, la 95e session de la Commission de politique générale de l’Organisation mondiale des douanes (OMD). Une première en Afrique subsaharienne francophone qui consacre les efforts de modernisation de l’administration douanière béninoise et renforce le positionnement du pays comme plateforme commerciale régionale. La facilitation des échanges, la…",
-      "country": "BEN",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [
-        "AGRICULTURE"
-      ],
-      "lang": "fr",
-      "published": "2026-12-05T05:48:57+00:00",
-      "lead_source": {
-        "id": "financ-afr",
-        "name": "Financial Afrik",
-        "tier": 2,
-        "url": "https://www.financialafrik.com/2026/12/05/douanes-le-benin-affirme-son-ambition-de-hub-commercial-regional/"
-      },
-      "confirming_sources": [
-        {
-          "id": "financ-afr",
-          "name": "Financial Afrik",
-          "tier": 2,
-          "url": "https://www.financialafrik.com/2026/12/05/douanes-le-benin-affirme-son-ambition-de-hub-commercial-regional/"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "2e1cd02a8e",
       "title": "2.4km below the surface, UCT scientist investigates an underwater mountain in the high seas",
       "summary": "In September this year, a UCT oceanographer deployed a R2-million instrument from a South African research ship. It now sits 2,379m below the surface, about 500km off the south coast, collecting important data about an underwater mountain as part of an international research project.",
@@ -5402,72 +5368,6 @@
           "name": "AllAfrica · Nigeria",
           "tier": 2,
           "url": "https://allafrica.com/stories/202612050002.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "f37efdddb6",
-      "title": "Le Sénégal lève 80 milliards de FCFA sur le marché de l’UMOA",
-      "summary": "Le Sénégal a mobilisé, vendredi 4 décembre 2026, 80 milliards de FCFA (136 millions de dollars) sur le marché régional des titres publics de l’Union monétaire ouest-africaine (UMOA). Si Dakar est parvenu à lever l’intégralité du montant recherché, les conditions financières de l’opération témoignent d’un coût de refinancement toujours élevé, avec des rendements moyens pondérés…",
-      "country": "SEN",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "fr",
-      "published": "2026-12-04T22:01:50+00:00",
-      "lead_source": {
-        "id": "financ-afr",
-        "name": "Financial Afrik",
-        "tier": 2,
-        "url": "https://www.financialafrik.com/2026/12/04/le-senegal-leve-80-milliards-de-fcfa-sur-le-marche-de-lumoa/"
-      },
-      "confirming_sources": [
-        {
-          "id": "financ-afr",
-          "name": "Financial Afrik",
-          "tier": 2,
-          "url": "https://www.financialafrik.com/2026/12/04/le-senegal-leve-80-milliards-de-fcfa-sur-le-marche-de-lumoa/"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "ff8b69c62e",
-      "title": "Sénégal: les survivants des pirogues parties vers les Canaries accueillis à Bargny",
-      "summary": "Au Sénégal, des rescapés des pirogues parties vers les îles Canaries sont rentrés au pays vendredi 4 décembre, après les nombreux drames sur la route atlantique. C'est le cas à Bargny, près de Dakar, d'où une pirogue de près de 400 personnes était partie le 19 novembre dernier. Sur place, les 171 rescapés sont pris en charge, tandis que des familles cherchent encore leurs proches disparus.",
-      "country": "SEN",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [
-        "CONSTRUCTION"
-      ],
-      "lang": "fr",
-      "published": "2026-12-04T22:00:28+00:00",
-      "lead_source": {
-        "id": "rfi-afr",
-        "name": "RFI Afrique",
-        "tier": 1,
-        "url": "https://www.rfi.fr/fr/afrique/20261204-s%C3%A9n%C3%A9gal-les-survivants-des-pirogues-parties-vers-les-canaries-accueillis-%C3%A0-bargny"
-      },
-      "confirming_sources": [
-        {
-          "id": "rfi-afr",
-          "name": "RFI Afrique",
-          "tier": 1,
-          "url": "https://www.rfi.fr/fr/afrique/20261204-s%C3%A9n%C3%A9gal-les-survivants-des-pirogues-parties-vers-les-canaries-accueillis-%C3%A0-bargny"
         }
       ],
       "confirmation_count": 1
@@ -5731,6 +5631,38 @@
       "confirmation_count": 1
     },
     {
+      "id": "cd9f0d884b",
+      "title": "Sierra Leone VP Jalloh: Drug trafficker Bolle Jos is a transnational issue",
+      "summary": "From a Dutch extradition demand to US deportees, maritime security and rapprochement with the Sahel states, Sierra Leone Vice President Mohamed Jalloh faces a tricky slate of problems on which to apply his veteran diplomatic skills.",
+      "country": "SLE",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-04T18:08:22+00:00",
+      "lead_source": {
+        "id": "africa-rep",
+        "name": "The Africa Report",
+        "tier": 2,
+        "url": "https://www.theafricareport.com/438616/sierra-leone-vp-jalloh-drug-trafficker-bolle-jos-is-a-transnational-issue/"
+      },
+      "confirming_sources": [
+        {
+          "id": "africa-rep",
+          "name": "The Africa Report",
+          "tier": 2,
+          "url": "https://www.theafricareport.com/438616/sierra-leone-vp-jalloh-drug-trafficker-bolle-jos-is-a-transnational-issue/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
       "id": "9d50071235",
       "title": "Patricia Akiror - From Masaka School Football to Uganda's National Teams and US University Soccer",
       "summary": "[Nile Post] Patricia Akiror's football career has taken her from school football in Masaka to Uganda's national teams, domestic league success and a university football opportunity in the United States.",
@@ -5829,102 +5761,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "57592f8b4e",
-      "title": "Chameleone Was 'Like a Brother' - PM Nabbanja",
-      "summary": "[Nile Post] Prime Minister Robinah Nabbanja has joined Ugandans in mourning musician Joseph Mayanja, popularly known as Jose Chameleone, describing him as more than a music icon but also a brother and personal friend.",
-      "country": "UGA",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-04T18:02:50+00:00",
-      "lead_source": {
-        "id": "aa-uga",
-        "name": "AllAfrica · Ouganda",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612040541.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-uga",
-          "name": "AllAfrica · Ouganda",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612040541.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "2cc1ed0a42",
-      "title": "Parliament Pays Tribute to Chameleone, Recalls Singer's Last Visit to MPs",
-      "summary": "[Nile Post] Parliament has paid tribute to musician Joseph Mayanja, popularly known as Jose Chameleone, describing him as a generational artist whose music transcended Uganda's borders and helped elevate the country's music industry.",
-      "country": "UGA",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-04T18:02:50+00:00",
-      "lead_source": {
-        "id": "aa-uga",
-        "name": "AllAfrica · Ouganda",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612040542.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-uga",
-          "name": "AllAfrica · Ouganda",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612040542.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "2c8936b9b4",
-      "title": "Angola : Unitel élargit son offensive judiciaire contre Isabel dos Santos à Londres",
-      "summary": "L’opérateur angolais de télécommunications Unitel vient de remporter une nouvelle bataille judiciaire contre Isabel dos Santos, fille de l’ancien président angolais José Eduardo dos Santos. Dans une décision rendue le 24 novembre 2026, le tribunal commercial de la Haute Cour de justice d’Angleterre et du pays de Galles a autorisé Unitel à élargir ses demandes…",
-      "country": "AGO",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "fr",
-      "published": "2026-12-04T17:52:15+00:00",
-      "lead_source": {
-        "id": "financ-afr",
-        "name": "Financial Afrik",
-        "tier": 2,
-        "url": "https://www.financialafrik.com/2026/12/04/angola-unitel-elargit-son-offensive-judiciaire-contre-isabel-dos-santos-a-londres/"
-      },
-      "confirming_sources": [
-        {
-          "id": "financ-afr",
-          "name": "Financial Afrik",
-          "tier": 2,
-          "url": "https://www.financialafrik.com/2026/12/04/angola-unitel-elargit-son-offensive-judiciaire-contre-isabel-dos-santos-a-londres/"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "855974b48f",
       "title": "Cameroun : « La politique est un fait, mais l’unité nationale est une valeur », plaide le chef du Ngondo",
       "summary": "De passage à Paris pour sa première tournée européenne à la tête de l’assemblée traditionnelle des peuples sawa, le roi Gaston Mbodi Épée, chef supérieur du canton Bassa-Wouri, appelle à l’apaisement face à la montée des discours tribaux au Cameroun. Entretien vidéo.",
@@ -5954,38 +5790,6 @@
           "name": "Jeune Afrique",
           "tier": 2,
           "url": "https://www.jeuneafrique.com/1868482/politique/cameroun-la-politique-est-un-fait-mais-lunite-nationale-est-une-valeur-plaide-le-chef-du-ngondo/"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "6c40eaec74",
-      "title": "Ghana : la BIDC aux prises avec Fidelity Bank à la veille de son introduction en Bourse",
-      "summary": "À quelques jours de son introduction à la Bourse du Ghana (Ghana Stock Exchange), Fidelity Bank Ghana PLC reste engagée dans un contentieux judiciaire avec la Banque d’investissement et de développement de la CEDEAO (BIDC), portant sur l’exécution d’une garantie bancaire. L’affaire, relayée le 2 décembre 2026 par le média spécialisé Takyon Law, figure parmi…",
-      "country": "GHA",
-      "category": "ECONOMIE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "fr",
-      "published": "2026-12-04T17:33:17+00:00",
-      "lead_source": {
-        "id": "financ-afr",
-        "name": "Financial Afrik",
-        "tier": 2,
-        "url": "https://www.financialafrik.com/2026/12/04/ghana-la-bidc-aux-prises-avec-fidelity-bank-a-la-veille-de-son-introduction-en-bourse/"
-      },
-      "confirming_sources": [
-        {
-          "id": "financ-afr",
-          "name": "Financial Afrik",
-          "tier": 2,
-          "url": "https://www.financialafrik.com/2026/12/04/ghana-la-bidc-aux-prises-avec-fidelity-bank-a-la-veille-de-son-introduction-en-bourse/"
         }
       ],
       "confirmation_count": 1
@@ -6311,70 +6115,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "0eb3939941",
-      "title": "Moçambique: Bispo de Pemba denuncia decapitação de dois cristãos",
-      "summary": "Dois cristãos foram decapitados nos últimos dias em Moçambique na sequência da nova vaga de ataques a quatro distritos da província de Cabo Delgado.  A denúncia foi feita pelas autoridades religiosas.",
-      "country": "MOZ",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "pt",
-      "published": "2026-12-04T14:37:49+00:00",
-      "lead_source": {
-        "id": "rfi-pt",
-        "name": "RFI Português",
-        "tier": 1,
-        "url": "https://www.rfi.fr/pt/%C3%A1frica-lus%C3%B3fona/20261204-mo%C3%A7ambique-bispo-de-pemba-denuncia-decapita%C3%A7%C3%A3o-de-dois-crist%C3%A3os"
-      },
-      "confirming_sources": [
-        {
-          "id": "rfi-pt",
-          "name": "RFI Português",
-          "tier": 1,
-          "url": "https://www.rfi.fr/pt/%C3%A1frica-lus%C3%B3fona/20261204-mo%C3%A7ambique-bispo-de-pemba-denuncia-decapita%C3%A7%C3%A3o-de-dois-crist%C3%A3os"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "ac7bb3da06",
-      "title": "Angola: “Man Genas” condenado por difamação",
-      "summary": "A justiça angolana condenou, esta sexta-feira, Gerson Emanuel Quintas, também conhecido por \"Man Genas\", a 45 dias de multa no valor de mais de 200 mil kwanzas por difamação, tendo-o absolvido dos crimes de  calúnia e injúria. A sua esposa, Suzeth Vumbi, de 27 anos, foi absolvida de todas as acusações no mesmo processo ligado às denúncias do casal sobre o envolvimento de altas patentes no tráfico de droga. A acusação considera a terceira das duas anteriores condenações…",
-      "country": "AGO",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "pt",
-      "published": "2026-12-04T14:17:10+00:00",
-      "lead_source": {
-        "id": "rfi-pt",
-        "name": "RFI Português",
-        "tier": 1,
-        "url": "https://www.rfi.fr/pt/%C3%A1frica-lus%C3%B3fona/20261204-angola-man-genas-condenado-por-difama%C3%A7%C3%A3o"
-      },
-      "confirming_sources": [
-        {
-          "id": "rfi-pt",
-          "name": "RFI Português",
-          "tier": 1,
-          "url": "https://www.rfi.fr/pt/%C3%A1frica-lus%C3%B3fona/20261204-angola-man-genas-condenado-por-difama%C3%A7%C3%A3o"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "4e636d6878",
       "title": "Mozambique: CPG Bunkering expands fleet and local workforce",
       "summary": "CPG Bunkering has strengthened its marine fuel supply capabilities in Mozambique with the arrival of CPG Maximilien, a new 6,000 DWT bunker vessel equipped with twin-screw propulsion and Dynamic Positioning Class 1 (DP1) capabilities. The latest addition represents a significant investment in the company’s operational capacity, reinforcing its commitment to delivering safe, efficient and reliable…\nSource",
@@ -6404,6 +6144,38 @@
           "name": "Club of Mozambique",
           "tier": 2,
           "url": "https://clubofmozambique.com/news/mozambique-cpg-bunkering-expands-fleet-and-local-workforce/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "c3dfd0cabb",
+      "title": "Rivers State: Wike’s kingdom faces a two-round test",
+      "summary": "Nyesom Wike has bent Rivers State – and much of Nigeria’s old ruling party – to his will. January’s presidential vote will show whether his machine can deliver again or whether power will slip from his grasp.",
+      "country": "NGA",
+      "category": "POLITIQUE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": "ADOPTE",
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-04T13:55:30+00:00",
+      "lead_source": {
+        "id": "africa-rep",
+        "name": "The Africa Report",
+        "tier": 2,
+        "url": "https://www.theafricareport.com/438607/rivers-state-wikes-kingdom-faces-a-two-round-test/"
+      },
+      "confirming_sources": [
+        {
+          "id": "africa-rep",
+          "name": "The Africa Report",
+          "tier": 2,
+          "url": "https://www.theafricareport.com/438607/rivers-state-wikes-kingdom-faces-a-two-round-test/"
         }
       ],
       "confirmation_count": 1
@@ -6569,38 +6341,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "8050ce54b6",
-      "title": "Futebol africano: Achraf Hakimi e Marrocos consagrados pelos Prémios CAF",
-      "summary": "Os Prémios da CAF foram divulgados na noite de quinta-feira em Lagos, na Nigéria. Marrocos esteve especialmente em destaque, com Achraf Hakimi a ser consagrado como melhor futebolista africano do ano pela segunda temporada consecutiva.",
-      "country": "NGA",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "pt",
-      "published": "2026-12-04T13:14:03+00:00",
-      "lead_source": {
-        "id": "rfi-pt",
-        "name": "RFI Português",
-        "tier": 1,
-        "url": "https://www.rfi.fr/pt/desporto/20261204-futebol-africano-achraf-hakimi-e-marrocos-consagrados-pelos-pr%C3%A9mios-caf"
-      },
-      "confirming_sources": [
-        {
-          "id": "rfi-pt",
-          "name": "RFI Português",
-          "tier": 1,
-          "url": "https://www.rfi.fr/pt/desporto/20261204-futebol-africano-achraf-hakimi-e-marrocos-consagrados-pelos-pr%C3%A9mios-caf"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "df0f52ba63",
       "title": "Motsoaledi Pressed for Answers As Clinics Run Short of Medicine",
       "summary": "[Scrolla] The commission says shortages in the West Rand and Ekurhuleni involve about 48 types of medicine, including some used to treat mental health conditions.   The Health Department warned in October that some facilities might struggle to give patients several months' worth of chronic medicine over the holidays.",
@@ -6729,6 +6469,40 @@
       "confirmation_count": 1
     },
     {
+      "id": "4c9b841785",
+      "title": "Exclusive: South Africa’s PIC among four bidders who asked for more than the whole Dangote IPO",
+      "summary": "South Africa’s state pension manager, a Mauritius-registered investment vehicle and depository receipt programmes in Botswana and Kenya bid N3.14trn ($2.29bn) between them. They were allotted N233bn — and are taking back most of the refund pool.",
+      "country": "ZAF",
+      "category": "ECONOMIE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [
+        "AUTO"
+      ],
+      "lang": "en",
+      "published": "2026-12-04T11:54:24+00:00",
+      "lead_source": {
+        "id": "africa-rep",
+        "name": "The Africa Report",
+        "tier": 2,
+        "url": "https://www.theafricareport.com/438530/exclusive-south-africas-pic-among-four-bidders-who-asked-for-more-than-the-whole-dangote-ipo/"
+      },
+      "confirming_sources": [
+        {
+          "id": "africa-rep",
+          "name": "The Africa Report",
+          "tier": 2,
+          "url": "https://www.theafricareport.com/438530/exclusive-south-africas-pic-among-four-bidders-who-asked-for-more-than-the-whole-dangote-ipo/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
       "id": "39a35abc57",
       "title": "Zellige à l’Unesco : après la reconnaissance obtenue par l’Algérie, le Maroc prépare son dossier pour 2027",
       "summary": "L’inscription du zellige algérien au patrimoine immatériel mondial irrite Rabat, qui estime toujours que cette pratique est bien plus vivante sur son sol et avance des sources historiques pour prouver son antériorité. L’objectif est désormais de faire adopter son propre dossier l’année prochaine.",
@@ -6756,6 +6530,38 @@
           "name": "Jeune Afrique",
           "tier": 2,
           "url": "https://www.jeuneafrique.com/1868254/societe/zellige-a-lunesco-apres-la-reconnaissance-obtenue-par-lalgerie-le-maroc-prepare-son-dossier-pour-2027/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "d6efcfae09",
+      "title": "Sahel: Why nine European countries want to restore ties with the AES, against France’s wishes",
+      "summary": "Nine European countries have asked the European Commission to resume cooperation with Mali, Burkina Faso and Niger. Led by Germany, Belgium and Italy, the move runs counter to France’s hard line.",
+      "country": "BFA",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-04T11:00:00+00:00",
+      "lead_source": {
+        "id": "africa-rep",
+        "name": "The Africa Report",
+        "tier": 2,
+        "url": "https://www.theafricareport.com/438543/sahel-why-nine-european-countries-want-to-restore-ties-with-the-aes-against-frances-wishes/"
+      },
+      "confirming_sources": [
+        {
+          "id": "africa-rep",
+          "name": "The Africa Report",
+          "tier": 2,
+          "url": "https://www.theafricareport.com/438543/sahel-why-nine-european-countries-want-to-restore-ties-with-the-aes-against-frances-wishes/"
         }
       ],
       "confirmation_count": 1
@@ -6891,6 +6697,38 @@
       "confirmation_count": 1
     },
     {
+      "id": "997315d67f",
+      "title": "How Fixture Congestion Can Affect Football Betting",
+      "summary": "[Premium Times] Fixture congestion forces football teams to play multiple matches in a short period. Learn how busy schedules affect team performance, betting markets and match outcomes",
+      "country": "NGA",
+      "category": "ECONOMIE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-04T10:44:58+00:00",
+      "lead_source": {
+        "id": "aa-nga",
+        "name": "AllAfrica · Nigeria",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612040283.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-nga",
+          "name": "AllAfrica · Nigeria",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612040283.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
       "id": "2f63372e66",
       "title": "2026 CAF Awards - How Lagos Dazzled Africa in One Night",
       "summary": "[Premium Times] From African fashion and lively musical performances to a late start and a disappointing Nigerian haul, Lagos delivered a memorable night in every sense",
@@ -6918,6 +6756,102 @@
           "name": "AllAfrica · Nigeria",
           "tier": 2,
           "url": "https://allafrica.com/stories/202612040281.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "6c1dd939c8",
+      "title": "2027 - Abandon Your Presidential Ambition, Obasanjo Tells Atiku",
+      "summary": "[Vanguard] Former president Olusegun Obasanjo has urged his former deputy and African Democratic Congress (ADC) presidential candidate, Atiku Abubakar, to abandon his ambition of becoming Nigeria's president and allow younger Nigerians to take over the country's leadership.",
+      "country": "NGA",
+      "category": "POLITIQUE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-04T10:43:33+00:00",
+      "lead_source": {
+        "id": "aa-nga",
+        "name": "AllAfrica · Nigeria",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612040280.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-nga",
+          "name": "AllAfrica · Nigeria",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612040280.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "be81050221",
+      "title": "Give South-East Chance to Lead Nigeria, Obasanjo Urges Politicians",
+      "summary": "[Vanguard] Former President Olusegun Obasanjo has urged Nigeria's political class to give the South-East an opportunity to produce the country's president, saying the region should no longer be made to bear the consequences of the Nigerian Civil War.",
+      "country": "NGA",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-04T10:43:16+00:00",
+      "lead_source": {
+        "id": "aa-nga",
+        "name": "AllAfrica · Nigeria",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612040279.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-nga",
+          "name": "AllAfrica · Nigeria",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612040279.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "7b5c9f9449",
+      "title": "Obasanjo to Tinubu - Your Second Term Will Be Worse",
+      "summary": "[Vanguard] Former President Olusegun Obasanjo has warned President Bola Tinubu against seeking re-election in 2027, saying his second term would be worse than his current administration.",
+      "country": "NGA",
+      "category": "POLITIQUE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-04T10:42:46+00:00",
+      "lead_source": {
+        "id": "aa-nga",
+        "name": "AllAfrica · Nigeria",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612040278.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-nga",
+          "name": "AllAfrica · Nigeria",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612040278.html"
         }
       ],
       "confirmation_count": 1
@@ -7371,6 +7305,40 @@
       "confirmation_count": 1
     },
     {
+      "id": "ec20ebe030",
+      "title": "Has Aliko Dangote bitten off more than he can chew in Egypt?",
+      "summary": "Fresh from Africa’s biggest-ever IPO, the Nigerian billionaire is eyeing a third giant oil refinery. But replicating his success in North Africa may prove considerably harder.",
+      "country": "NGA",
+      "category": "ECONOMIE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [
+        "ENERGY"
+      ],
+      "lang": "en",
+      "published": "2026-12-04T10:15:00+00:00",
+      "lead_source": {
+        "id": "africa-rep",
+        "name": "The Africa Report",
+        "tier": 2,
+        "url": "https://www.theafricareport.com/438536/has-aliko-dangote-bitten-off-more-than-he-can-chew-in-egypt/"
+      },
+      "confirming_sources": [
+        {
+          "id": "africa-rep",
+          "name": "The Africa Report",
+          "tier": 2,
+          "url": "https://www.theafricareport.com/438536/has-aliko-dangote-bitten-off-more-than-he-can-chew-in-egypt/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
       "id": "f5186ac6e4",
       "title": "2027 - Taraba Police Warn Political Actors Against Violence",
       "summary": "[Premium Times] The Commissioner of Police, Edwin Ogbeghagha, gave the warning on Thursday during an inter-agency security meeting",
@@ -7494,6 +7462,40 @@
           "name": "AllAfrica · Afrique du Sud",
           "tier": 2,
           "url": "https://allafrica.com/stories/202612040232.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "54ea1b60fb",
+      "title": "Media Statement - NCOP Committee Expresses Extreme Disappointment As Key Government Departments Fail to Honour Engagement With Qadi Community",
+      "summary": "[Parliament of South Africa] The Select Committee on Public Petitions and Executive Undertakings has expressed extreme disappointment at the failure of key government departments to attend an engagement with the Qadi Community, aimed at finding lasting solutions to the community's longstanding grievances arising from its displacement during the construction of the Inanda Dam.",
+      "country": "ZAF",
+      "category": "INFRASTRUCTURE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [
+        "CONSTRUCTION"
+      ],
+      "lang": "en",
+      "published": "2026-12-04T10:04:14+00:00",
+      "lead_source": {
+        "id": "aa-zaf",
+        "name": "AllAfrica · Afrique du Sud",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612040231.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-zaf",
+          "name": "AllAfrica · Afrique du Sud",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612040231.html"
         }
       ],
       "confirmation_count": 1
@@ -7919,38 +7921,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "aef764d15a",
-      "title": "80-Year-Old Blind Woman Weeps As Remi Tinubu Gives Her &#x20A6;200,000",
-      "summary": "[Vanguard] Dutse -- An 80-year-old blind woman, Malama Barira Sani, from Ringim Local Government Area of Jigawa State, has broken down in tears of joy after receiving a ₦200,000 economic empowerment grant facilitated by Nigeria's First Lady, Senator Oluremi Tinubu.",
-      "country": "NGA",
-      "category": "ECONOMIE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-04T09:44:01+00:00",
-      "lead_source": {
-        "id": "aa-nga",
-        "name": "AllAfrica · Nigeria",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612040201.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-nga",
-          "name": "AllAfrica · Nigeria",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612040201.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "6b1abf1ab1",
       "title": "Guinness Matchday On Tour Set to Bring Premier League Vibes, Live Music to Hoima This Saturday",
       "summary": "[Nile Post] Hoima City is set for a blend of Premier League football and live music this Saturday, December 5, as Guinness Matchday on Tour makes a special stop in the city, bringing the full matchday atmosphere closer to football supporters.",
@@ -8111,104 +8081,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "c076e95544",
-      "title": "2027 - I Want to Make Nigeria Work, Obi Tells Ondo Voters",
-      "summary": "[Premium Times] Mr Obi emphasised that national unity, security and economic recovery are the foundation of his political ambition, saying that Nigeria needs leadership capable of bringing citizens together, irrespective of their ethnic, religious and political differences.",
-      "country": "NGA",
-      "category": "ECONOMIE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": "ADOPTE",
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-04T09:39:24+00:00",
-      "lead_source": {
-        "id": "aa-nga",
-        "name": "AllAfrica · Nigeria",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612040189.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-nga",
-          "name": "AllAfrica · Nigeria",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612040189.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "ab2d1774ce",
-      "title": "Abuja Roads Need Firm Enforcement",
-      "summary": "[Daily Trust] Reckless driving is becoming a dangerous signature problem on the carefully planned roads and streets of the Federal Capital Territory (FCT). Indeed, a high-risk culture of cutting corners has crept into the habits of some motorcycle, tricycle and vehicle operators who seem to have forgotten the very idea of a city governed by laws.",
-      "country": "NGA",
-      "category": "SANTE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [
-        "AUTO"
-      ],
-      "lang": "en",
-      "published": "2026-12-04T09:39:03+00:00",
-      "lead_source": {
-        "id": "aa-nga",
-        "name": "AllAfrica · Nigeria",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612040188.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-nga",
-          "name": "AllAfrica · Nigeria",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612040188.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "d19b1c19e1",
-      "title": "Start Election Monitoring Now, Adc Chair Tells Election Observers",
-      "summary": "[Daily Trust] The National Chairman of the African Democratic Congress (ADC), Senator David Mark, has urged the National Democratic Institute (NDI) and other election observer missions to immediately kick start monitoring the electoral processes ahead of the 2027 elections, rather than wait until election day.",
-      "country": "NGA",
-      "category": "POLITIQUE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-04T09:38:42+00:00",
-      "lead_source": {
-        "id": "aa-nga",
-        "name": "AllAfrica · Nigeria",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612040187.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-nga",
-          "name": "AllAfrica · Nigeria",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612040187.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "692aea4c13",
       "title": "A Talent for Murder Delivers Mystery, Manipulation and a Masterclass in Psychological Games",
       "summary": "[Daily Maverick] You'll have fun debating the end of A Talent for Murder, or maybe it'll give you a migraine. Either way, outstanding performances from Helen Mirren and Alden Ehrenreich elevate this slippery thriller that blurs fact and fiction.",
@@ -8332,38 +8204,6 @@
           "name": "Africanews FR",
           "tier": 2,
           "url": "http://fr.africanews.com/2026/12/03/senegal-1-350-migrants-secourus-en-mer-en-neuf-jours/"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "99d603e8d4",
-      "title": "22 anos depois, os Jogos da Juventude da Região 5 estão de regresso a Maputo",
-      "summary": "A partir de 4 de Dezembro, Maputo e Matola vão acolher 2.400 atletas que vão disputar os Jogos da Juventude da Região 5, um evento que se segue aos Jogos Olímpicos da Juventude no Senegal, onde África levou para casa mais de 70 medalhas. Edgar Leandro, do Conselho de Desportos da União Africana, afirma que os jovens que saírem destes jogos \"estarão melhor preparados para competições continentais e internacionais\".",
-      "country": "MOZ",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "pt",
-      "published": "2026-12-04T09:11:37+00:00",
-      "lead_source": {
-        "id": "rfi-pt",
-        "name": "RFI Português",
-        "tier": 1,
-        "url": "https://www.rfi.fr/pt/programas/desporto/20261204-22-anos-depois-os-jogos-da-juventude-da-regi%C3%A3o-5-est%C3%A3o-de-regresso-a-maputo"
-      },
-      "confirming_sources": [
-        {
-          "id": "rfi-pt",
-          "name": "RFI Português",
-          "tier": 1,
-          "url": "https://www.rfi.fr/pt/programas/desporto/20261204-22-anos-depois-os-jogos-da-juventude-da-regi%C3%A3o-5-est%C3%A3o-de-regresso-a-maputo"
         }
       ],
       "confirmation_count": 1
@@ -8853,6 +8693,38 @@
       "confirmation_count": 1
     },
     {
+      "id": "9cc3741dfa",
+      "title": "Nairobi, Harare, Kinshasa: Which African cities are the most corrupt in 2026?",
+      "summary": "Often a telling indicator of a society’s health, the level of corruption is also a key signal for investors. The results of our 2026 survey of residents of the cities concerned makes for grim reading: only seven of the 37 cities reach the average.",
+      "country": "KEN",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-04T06:24:10+00:00",
+      "lead_source": {
+        "id": "africa-rep",
+        "name": "The Africa Report",
+        "tier": 2,
+        "url": "https://www.theafricareport.com/438503/nairobi-harare-kinshasa-which-african-cities-are-seen-as-the-most-corrupt-in-2026/"
+      },
+      "confirming_sources": [
+        {
+          "id": "africa-rep",
+          "name": "The Africa Report",
+          "tier": 2,
+          "url": "https://www.theafricareport.com/438503/nairobi-harare-kinshasa-which-african-cities-are-seen-as-the-most-corrupt-in-2026/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
       "id": "31888aebfc",
       "title": "Ndabeni Calls for Greater Participation of Local Businesses in Mining Value Chain",
       "summary": "[SAnews.gov.za] Small Business Development Minister Stella Ndabeni has called for greater participation of local small, micro and medium enterprises (MSMEs) in the mining value chain, saying the country's mineral wealth must translate into more jobs, sustainable businesses and shared prosperity for mining communities.",
@@ -9202,6 +9074,38 @@
           "name": "AllAfrica · Tanzanie",
           "tier": 2,
           "url": "https://allafrica.com/stories/202612040054.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "13038e0254",
+      "title": "Joburg's Water Restrictions Aren't Being Enforced While JMPD, Joburg Water At Odds",
+      "summary": "[Daily Maverick] Twelve days into level 2 restrictions, bylaws are unpoliced after a disagreement over enforcement responsibilities between Johannesburg Water and the JMPD.",
+      "country": "ZAF",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-04T05:47:49+00:00",
+      "lead_source": {
+        "id": "aa-zaf",
+        "name": "AllAfrica · Afrique du Sud",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612040053.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-zaf",
+          "name": "AllAfrica · Afrique du Sud",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612040053.html"
         }
       ],
       "confirmation_count": 1
@@ -9627,70 +9531,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "b892146b69",
-      "title": "DRAGON CITY: Joburg community up in arms over 50-year mall lease on former green belt",
-      "summary": "Despite years of community opposition and a successful high court challenge, the City of Johannesburg has paved the way for a proposed 50-year lease on former public open space to accommodate a R100m shopping centre.",
-      "country": "ZAF",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-03T22:00:37+00:00",
-      "lead_source": {
-        "id": "daily-mav",
-        "name": "Daily Maverick",
-        "tier": 2,
-        "url": "https://www.dailymaverick.co.za/article/2026-12-03-joburg-community-up-in-arms-over-50-year-mall-lease-on-former-green-belt/"
-      },
-      "confirming_sources": [
-        {
-          "id": "daily-mav",
-          "name": "Daily Maverick",
-          "tier": 2,
-          "url": "https://www.dailymaverick.co.za/article/2026-12-03-joburg-community-up-in-arms-over-50-year-mall-lease-on-former-green-belt/"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "e1d4ad4b17",
-      "title": "NATIONAL SECURITY: SA’s double battle: The threats within and global thugs ignoring borders",
-      "summary": "South African police leaders have been in Hong Kong this week, strengthening relations with counterparts from nearly 200 other countries in the hope of improving crackdowns on criminals who ignore borders. Meanwhile, back home, the collusion scandal has exposed more law enforcement friction, with suspended intelligence watchdog Imtiaz Fazel recently denying that he is a national security threat.",
-      "country": "ZAF",
-      "category": "REGULATION",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-03T21:49:07+00:00",
-      "lead_source": {
-        "id": "daily-mav",
-        "name": "Daily Maverick",
-        "tier": 2,
-        "url": "https://www.dailymaverick.co.za/article/2026-12-03-sas-double-battle-the-threats-within-and-global-thugs-ignoring-borders/"
-      },
-      "confirming_sources": [
-        {
-          "id": "daily-mav",
-          "name": "Daily Maverick",
-          "tier": 2,
-          "url": "https://www.dailymaverick.co.za/article/2026-12-03-sas-double-battle-the-threats-within-and-global-thugs-ignoring-borders/"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "5a2cf83e84",
       "title": "Constitutional changes could see Abiy Ahmed become Ethiopia’s president",
       "summary": "Ethiopia approved on Thursday constitutional changes that will pave the way for current prime minister Abiy Ahmed to become president.",
@@ -10047,6 +9887,38 @@
       "confirmation_count": 1
     },
     {
+      "id": "e0f475ad5d",
+      "title": "After triumphant Kenya judge election to the ICC, Foreign Minister Mudavadi kills the vibe",
+      "summary": "It should have been a triumph after a year of heavy campaigning for Kenyan Supreme Court Judge Ndung’u to take a seat in the International Criminal Court in The Hague, but critics lashed out at Mudavadi after he called on the court to water down the Rome Statute.",
+      "country": "KEN",
+      "category": "POLITIQUE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-03T16:05:21+00:00",
+      "lead_source": {
+        "id": "africa-rep",
+        "name": "The Africa Report",
+        "tier": 2,
+        "url": "https://www.theafricareport.com/438500/after-triumphant-kenya-judge-election-to-the-icc-foreign-minister-mudavadi-kills-the-vibe/"
+      },
+      "confirming_sources": [
+        {
+          "id": "africa-rep",
+          "name": "The Africa Report",
+          "tier": 2,
+          "url": "https://www.theafricareport.com/438500/after-triumphant-kenya-judge-election-to-the-icc-foreign-minister-mudavadi-kills-the-vibe/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
       "id": "e2f9008dcb",
       "title": "Tensions Algérie-Maroc : objet de discorde, le zellige inscrit au patrimoine immatériel de l'Unesco",
       "summary": "Le zellige, pièce de céramique traditionnellement utilisée au Maghreb et en Andalousie pour former des mosaïques, a été ajouté jeudi au patrimoine immatériel de l'Unesco après une intense bataille entre l'Algérie et le Maroc, qui s'en disputent la paternité.",
@@ -10074,38 +9946,6 @@
           "name": "France 24 Afrique",
           "tier": 1,
           "url": "https://www.france24.com/fr/afrique/20261203-tensions-alg%C3%A9rie-maroc-objet-discorde-zellige-inscrit-patrimoine-immat%C3%A9riel-unesco"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "dc70015a32",
-      "title": "Home Affairs Expands Smart ID Replacement Services By 423 Percent Through Banking Partnership",
-      "summary": "[SAnews.gov.za] The Department of Home Affairs has significantly expanded access to Smart ID Card replacement services across South Africa, increasing the number of permanent service points by 423% over the past eight months through its digital partnership with the banking sector.",
-      "country": "ZAF",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-03T15:19:53+00:00",
-      "lead_source": {
-        "id": "aa-zaf",
-        "name": "AllAfrica · Afrique du Sud",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612030375.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-zaf",
-          "name": "AllAfrica · Afrique du Sud",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612030375.html"
         }
       ],
       "confirmation_count": 1
@@ -10177,38 +10017,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "2696f1823a",
-      "title": "Nacada Secures Sh50mn Fine for Cannabis Trafficker",
-      "summary": "[Capital FM] Nairobi -- In a landmark ruling that underscores the government's relentless war on narcotics, the National Authority for the Campaign Against Alcohol and Drug Abuse (NACADA) has secured a staggering Sh50 million fine against a notorious drug trafficker.",
-      "country": "KEN",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-03T15:13:40+00:00",
-      "lead_source": {
-        "id": "aa-ken",
-        "name": "AllAfrica · Kenya",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612030364.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-ken",
-          "name": "AllAfrica · Kenya",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612030364.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "b373f78b5a",
       "title": "Nigerian lawmakers seek audit of Chinese businesses over threat to local jobs",
       "summary": "Parliament also raised concern about the risk of counterfeit and substandard goods.",
@@ -10268,6 +10076,102 @@
           "name": "Jeune Afrique",
           "tier": 2,
           "url": "https://www.jeuneafrique.com/1867971/economie-entreprises/fmi-club-de-paris-et-dette-cachee-pour-dakar-les-planetes-salignent/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "6934ff7527",
+      "title": "Today in History - Muteesa II Receives Military Funeral in London",
+      "summary": "[Nile Post] Twelve days after his death in exile, former Buganda King and Uganda's first President, Ssekabaka Sir Edward Frederick William David Walugembe Mutebi Luwangula Muteesa II, was accorded a military funeral at the Guards' Chapel, also known as the Royal Military Chapel, at Wellington Barracks in Westminster, London, on December 3, 1969.",
+      "country": "UGA",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-03T12:52:35+00:00",
+      "lead_source": {
+        "id": "aa-uga",
+        "name": "AllAfrica · Ouganda",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612030273.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-uga",
+          "name": "AllAfrica · Ouganda",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612030273.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "76ddefdfc4",
+      "title": "Uganda Mourns a Year of Loss As Prominent Figures Die in 2026",
+      "summary": "[Nile Post] 2026 is not even done but it is already feels like the one year in recent memory in which Uganda lost the most of its prominent personalities. Uganda is reflecting on a year marked by the loss of prominent personalities whose contributions to music, theatre, comedy, politics, cultural leadership and public service left a lasting imprint on the country.",
+      "country": "UGA",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-03T12:52:21+00:00",
+      "lead_source": {
+        "id": "aa-uga",
+        "name": "AllAfrica · Ouganda",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612030272.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-uga",
+          "name": "AllAfrica · Ouganda",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612030272.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "a0b75791a1",
+      "title": "Matiang'i Says Kenya At Difficult Moment As He Accepts 2027 Presidential Nomination",
+      "summary": "[Capital FM] Nairobi -- Former Interior Cabinet Secretary Fred Matiang'i has formally accepted Jubilee Party's nomination as its presidential candidate for the August 2027 General Election, saying he is aware of the responsibility and expectations that come with the position.",
+      "country": "KEN",
+      "category": "POLITIQUE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-03T12:50:00+00:00",
+      "lead_source": {
+        "id": "aa-ken",
+        "name": "AllAfrica · Kenya",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612030258.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-ken",
+          "name": "AllAfrica · Kenya",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612030258.html"
         }
       ],
       "confirmation_count": 1
@@ -10916,38 +10820,6 @@
           "name": "France 24 Afrique",
           "tier": 1,
           "url": "https://www.france24.com/fr/vid%C3%A9o/20261202-c%C3%B4te-d-ivoire-la-directrice-ex%C3%A9cutive-de-l-onusida-en-visite-%C3%A0-abidjan"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "b8ab5bb415",
-      "title": "Au Rwanda, un nouveau traitement du VIH/SIDA redonne espoir",
-      "summary": "🇷🇼 Le Rwanda déploie le Lénacapavir, un nouveau traitement préventif contre le VIH administré en deux injections par an. L’OMS salue une avancée majeure, face à la PrEP orale qui nécessite une prise quotidienne. En Afrique, près de 25 millions de personnes vivent avec le VIH, selon l’Onusida.",
-      "country": "RWA",
-      "category": "SANTE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "fr",
-      "published": "2026-12-02T16:56:51+00:00",
-      "lead_source": {
-        "id": "f24-afr",
-        "name": "France 24 Afrique",
-        "tier": 1,
-        "url": "https://www.france24.com/fr/vid%C3%A9o/20261202-au-rwanda-un-nouveau-traitement-du-vih-sida-redonne-espoir"
-      },
-      "confirming_sources": [
-        {
-          "id": "f24-afr",
-          "name": "France 24 Afrique",
-          "tier": 1,
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261202-au-rwanda-un-nouveau-traitement-du-vih-sida-redonne-espoir"
         }
       ],
       "confirmation_count": 1
@@ -12439,38 +12311,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "761cc25748",
-      "title": "Tanzania Zeroes in On Domestic Revenue to Finance Projects That Advance Its Economy",
-      "summary": "[Daily News] Paris -- THE Minister for Finance, Khamis Mussa Omar, has reaffirmed the country's commitment to prioritising domestic revenue as the primary source of financing development projects and economic transformation.",
-      "country": "TZA",
-      "category": "ECONOMIE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-11-27T05:11:48+00:00",
-      "lead_source": {
-        "id": "aa-tza",
-        "name": "AllAfrica · Tanzanie",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202611270067.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-tza",
-          "name": "AllAfrica · Tanzanie",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202611270067.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "e7a6a58621",
       "title": "Opposition Parties Question Discrepancies in 2025 Public Accounts",
       "summary": "[AIM] Maputo -- Opposition parliamentary groups have questioned discrepancies in the government's 2025 public accounts, demanding explanations for differences between reported State revenue, total resources and public expenditure.",
@@ -12562,6 +12402,40 @@
           "name": "AllAfrica · Sénégal",
           "tier": 2,
           "url": "https://allafrica.com/stories/202611270005.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "19e70cb2a3",
+      "title": "Mozambique Target Maiden Under-17 Title On Home Soil",
+      "summary": "[Cosafa] The TotalEnergies CAF Under-17 Africa Cup of Nations 2027 | COSAFA Qualifier will be staged in Maputo, Mozambique, from December 4-12, 2026, with teams competing for the regional title and places at the continental finals.",
+      "country": "MOZ",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [
+        "ENERGY"
+      ],
+      "lang": "en",
+      "published": "2026-11-26T10:54:15+00:00",
+      "lead_source": {
+        "id": "aa-moz",
+        "name": "AllAfrica · Mozambique",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202611260283.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-moz",
+          "name": "AllAfrica · Mozambique",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202611260283.html"
         }
       ],
       "confirmation_count": 1
@@ -12693,38 +12567,6 @@
           "name": "AllAfrica · Mozambique",
           "tier": 2,
           "url": "https://allafrica.com/stories/202611260235.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "80ba30f2dc",
-      "title": "EU Military Assistance to Mozambique Extended Until 2028",
-      "summary": "[AIM] Maputo -- The Council of the European Union (EU) has decided to extend the mandate of its Military Assistance Mission in Mozambique (EUMAM-MOZ) until 31 December 2028, with a budget of 17.17 million Euros (approximately 18.82 million US dollars at the current exchange rate) to cover the mission's common costs over the two-year period.",
-      "country": "MOZ",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-11-26T05:08:39+00:00",
-      "lead_source": {
-        "id": "aa-moz",
-        "name": "AllAfrica · Mozambique",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202611260073.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-moz",
-          "name": "AllAfrica · Mozambique",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202611260073.html"
         }
       ],
       "confirmation_count": 1
@@ -13438,6 +13280,38 @@
       "confirmation_count": 1
     },
     {
+      "id": "2aae5f44cc",
+      "title": "CAF Women's Champions League - Khadija Er-Rmichi Claims Third Individual Award",
+      "summary": "[CAF] Sixteen years after making her debut for AS FAR, Khadija Er-Rmichi continues to establish herself as one of the leading goalkeepers in African women's football.",
+      "country": "MAR",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-11-16T09:52:27+00:00",
+      "lead_source": {
+        "id": "aa-mar",
+        "name": "AllAfrica · Maroc",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202611160262.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-mar",
+          "name": "AllAfrica · Maroc",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202611160262.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
       "id": "affc865005",
       "title": "AS FAR Make History With Third African Women's Title After Beating Sundowns in Final",
       "summary": "[CAF] Morocco's AS FAR have become the first club to successfully defend the CAF Women's Champions League, beating Mamelodi Sundowns 3-1 in Sunday's final in Ismailia to claim a record third African title.",
@@ -13465,38 +13339,6 @@
           "name": "AllAfrica · Maroc",
           "tier": 2,
           "url": "https://allafrica.com/stories/202611160196.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "9fea95423d",
-      "title": "Namibia Challenges UN to Uphold Western Sahara's Right to Freedom",
-      "summary": "[New Era] Loide Jason",
-      "country": "MAR",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-11-16T05:53:47+00:00",
-      "lead_source": {
-        "id": "aa-mar",
-        "name": "AllAfrica · Maroc",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202611160142.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-mar",
-          "name": "AllAfrica · Maroc",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202611160142.html"
         }
       ],
       "confirmation_count": 1
