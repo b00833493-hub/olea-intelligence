@@ -1,44 +1,43 @@
 {
-  "generated_at": "2026-12-24T16:27:48.903444+00:00",
+  "generated_at": "2026-12-24T21:58:46.365571+00:00",
   "stats": {
-    "total_signals": 464,
-    "verified_signals": 17,
-    "countries_covered": 33,
+    "total_signals": 460,
+    "verified_signals": 18,
+    "countries_covered": 32,
     "sources_active": 32,
     "per_country": {
+      "COD": 12,
+      "BFA": 10,
+      "ZAF": 64,
       "MRT": 2,
       "SEN": 49,
       "ZWE": 1,
-      "UGA": 33,
-      "ZAF": 65,
-      "NGA": 58,
+      "UGA": 35,
+      "NGA": 56,
       "TZA": 30,
-      "KEN": 50,
+      "KEN": 49,
       "TCD": 3,
       "MOZ": 44,
       "RWA": 2,
       "ZMB": 5,
-      "COD": 15,
       "GAB": 3,
-      "MLI": 5,
+      "MLI": 4,
       "CIV": 17,
-      "CMR": 4,
+      "ETH": 11,
+      "GIN": 4,
+      "CMR": 3,
       "GHA": 5,
       "MAR": 21,
-      "ETH": 8,
-      "MDG": 1,
-      "GIN": 4,
-      "DZA": 2,
+      "CAF": 3,
       "NAM": 2,
       "AGO": 14,
-      "BFA": 9,
       "NER": 1,
       "BEN": 2,
       "BDI": 1,
       "MWI": 4,
       "MUS": 1,
       "GNQ": 1,
-      "CAF": 2
+      "DZA": 1
     }
   },
   "sources": [
@@ -236,6 +235,136 @@
     }
   ],
   "signals": [
+    {
+      "id": "9d22cf9642",
+      "title": "RDC: à Kinshasa, des inondations meurtrières font plus d'une centaine de morts",
+      "summary": "En République démocratique du Congo, plus d'une centaine de personnes sont mortes et 12 sont portées disparues, après plusieurs jours de pluies diluviennes. La nuit du mercredi 23 au jeudi 24 décembre a été la plus meurtrière, avec 81 morts, selon un rapport de la Division provinciale de la santé. Ces chiffres encore provisoires ont été annoncés jeudi 24 décembre dans la soirée, par le gouverneur de la capitale.",
+      "country": "COD",
+      "category": "CLIMAT",
+      "severity": 4,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2026-12-24T21:48:27+00:00",
+      "lead_source": {
+        "id": "rfi-afr",
+        "name": "RFI Afrique",
+        "tier": 1,
+        "url": "https://www.rfi.fr/fr/afrique/20261224-rdc-%C3%A0-kinshasa-des-inondations-meurtri%C3%A8res-font-plus-d-une-centaine-de-morts"
+      },
+      "confirming_sources": [
+        {
+          "id": "rfi-afr",
+          "name": "RFI Afrique",
+          "tier": 1,
+          "url": "https://www.rfi.fr/fr/afrique/20261224-rdc-%C3%A0-kinshasa-des-inondations-meurtri%C3%A8res-font-plus-d-une-centaine-de-morts"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "c68f7f8739",
+      "title": "Burkina Faso: des dizaines de civils tués dans des villages du sud-est du pays",
+      "summary": "Dans le sud-est du Burkina Faso, des massacres de civils ont été perpétrés ce lundi 21 décembre 2026. Ces exactions ont eu lieu dans deux villages proches de Fada N'Gourma, dans une région du pays dominée par des groupes jihadistes du Jnim. Selon des sources locales, une cinquantaine de personnes ont été tuées par balle, dont une majorité de femmes et d'enfants. Les rescapés racontent avoir vu des militaires burkinabè ouvrir le feu.",
+      "country": "BFA",
+      "category": "POLITIQUE",
+      "severity": 4,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [
+        "POLITICAL_VIOLENCE"
+      ],
+      "lang": "fr",
+      "published": "2026-12-24T20:14:42+00:00",
+      "lead_source": {
+        "id": "rfi-afr",
+        "name": "RFI Afrique",
+        "tier": 1,
+        "url": "https://www.rfi.fr/fr/afrique/20261224-burkina-faso-des-dizaines-de-civils-tu%C3%A9s-dans-des-villages-du-sud-est-du-pays"
+      },
+      "confirming_sources": [
+        {
+          "id": "rfi-afr",
+          "name": "RFI Afrique",
+          "tier": 1,
+          "url": "https://www.rfi.fr/fr/afrique/20261224-burkina-faso-des-dizaines-de-civils-tu%C3%A9s-dans-des-villages-du-sud-est-du-pays"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "95ede9d072",
+      "title": "Six dead after lightning strikes South Africa football tournament",
+      "summary": "A lightning strike killed six people, including amateur soccer players, and injured at least 11 others during a soccer tournament in northern South Africa, municipal officials said Thursday.",
+      "country": "ZAF",
+      "category": "AUTRE",
+      "severity": 4,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-24T19:10:52+00:00",
+      "lead_source": {
+        "id": "afnews-en",
+        "name": "Africanews",
+        "tier": 2,
+        "url": "http://www.africanews.com/2026/12/24/six-dead-after-lightning-strikes-south-africa-football-tournament/"
+      },
+      "confirming_sources": [
+        {
+          "id": "afnews-en",
+          "name": "Africanews",
+          "tier": 2,
+          "url": "http://www.africanews.com/2026/12/24/six-dead-after-lightning-strikes-south-africa-football-tournament/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "f7faea1be5",
+      "title": "At least 30 civilians killed by armed men in eastern Burkina Faso, local sources say",
+      "summary": "At least 30 civilians, including women and children, were killed on Monday by unidentified \"armed men\" in a village in eastern Burkina Faso, local sources said on Thursday.",
+      "country": "BFA",
+      "category": "AUTRE",
+      "severity": 4,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-24T18:52:50+00:00",
+      "lead_source": {
+        "id": "afnews-en",
+        "name": "Africanews",
+        "tier": 2,
+        "url": "http://www.africanews.com/2026/12/24/at-least-30-civilians-killed-by-armed-men-in-eastern-burkina-faso-local-sources-say/"
+      },
+      "confirming_sources": [
+        {
+          "id": "afnews-en",
+          "name": "Africanews",
+          "tier": 2,
+          "url": "http://www.africanews.com/2026/12/24/at-least-30-civilians-killed-by-armed-men-in-eastern-burkina-faso-local-sources-say/"
+        }
+      ],
+      "confirmation_count": 1
+    },
     {
       "id": "5dc25c2f12",
       "title": "Mauritanie: des rassemblements continuent de réclamer la libération des manifestants arrêtés fin novembre",
@@ -692,38 +821,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "c559f1ca43",
-      "title": "Afrique du Sud: une fusillade près de Johannesburg fait neuf morts sur fond d'orpaillage illégal",
-      "summary": "En Afrique du Sud, neuf personnes ont été retrouvées mortes mercredi 23 décembre 2026, matin, tuées par balle, à l’ouest de Johannesburg, dans une ancienne région minière confrontée à l’orpaillage illégal. Les autorités suspectent les individus d'être des mineurs illégaux, abattus par un groupe rival ou victimes de rivalités internes.",
-      "country": "ZAF",
-      "category": "AUTRE",
-      "severity": 4,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "fr",
-      "published": "2026-12-23T21:58:18+00:00",
-      "lead_source": {
-        "id": "rfi-afr",
-        "name": "RFI Afrique",
-        "tier": 1,
-        "url": "https://www.rfi.fr/fr/afrique/20261223-afrique-du-sud-une-fusillade-pr%C3%A8s-de-johannesburg-fait-neuf-morts-sur-fond-d-orpaillage-ill%C3%A9gal"
-      },
-      "confirming_sources": [
-        {
-          "id": "rfi-afr",
-          "name": "RFI Afrique",
-          "tier": 1,
-          "url": "https://www.rfi.fr/fr/afrique/20261223-afrique-du-sud-une-fusillade-pr%C3%A8s-de-johannesburg-fait-neuf-morts-sur-fond-d-orpaillage-ill%C3%A9gal"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "54e9d20e18",
       "title": "Le Kenya déclare la fin de la première épidémie d'Ebola sur son sol",
       "summary": "Les autorités kényanes ont déclaré mercredi la fin de la première épidémie d'Ebola au Kenya, qui a fait deux morts dans ce pays d'Afrique de l'Est, 42 jours après la sortie de l'hôpital du dernier patient recensé.",
@@ -1162,38 +1259,6 @@
           "name": "Africanews",
           "tier": 2,
           "url": "http://www.africanews.com/2026/12/23/funding-our-childrens-future-senegals-finance-minister-defends-imf-bailout/"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "04fe88e9f0",
-      "title": "DECEMBER CARNAGE: More than 4,700 arrested as drunk driving drives deadly festive season road toll",
-      "summary": "Alcohol remains a major driver of South Africa’s festive-season road carnage. Advocates warn that inadequate roadside testing leaves motorists gambling with lives, while bereaved families carry lasting trauma.",
-      "country": "ZAF",
-      "category": "AUTRE",
-      "severity": 4,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-22T20:41:17+00:00",
-      "lead_source": {
-        "id": "daily-mav",
-        "name": "Daily Maverick",
-        "tier": 2,
-        "url": "https://www.dailymaverick.co.za/article/2026-12-22-more-than-4700-arrested-as-drunk-driving-drives-deadly-festive-season-road-toll/"
-      },
-      "confirming_sources": [
-        {
-          "id": "daily-mav",
-          "name": "Daily Maverick",
-          "tier": 2,
-          "url": "https://www.dailymaverick.co.za/article/2026-12-22-more-than-4700-arrested-as-drunk-driving-drives-deadly-festive-season-road-toll/"
         }
       ],
       "confirmation_count": 1
@@ -1821,6 +1886,116 @@
       "confirmation_count": 1
     },
     {
+      "id": "7949f22034",
+      "title": "Sénégal: l'Ofnac ouvre une enquête anti-corruption après des propos d'Ousmane Sonko",
+      "summary": "Au Sénégal, les déclarations d'Ousmane Sonko sont dans le viseur de l'Office nationale de lutte contre la corruption. Ce mardi lors d'une conférence de presse, le Président de l'Assemblée nationale a révélé avoir subi une tentative de corruption lorsqu'il était Premier ministre dans le but de faire passer certaines lois à l'Assemblée nationale. Ousmane Sonko annonce ce jeudi avoir saisi l'Ofnac en lui donnant les informations sur l'identité de son présumé corrupteur.",
+      "country": "SEN",
+      "category": "AUTRE",
+      "severity": 3,
+      "credibility": 5,
+      "verified": true,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2026-12-24T21:25:59+00:00",
+      "lead_source": {
+        "id": "f24-afr",
+        "name": "France 24 Afrique",
+        "tier": 1,
+        "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261224-s%C3%A9n%C3%A9gal-l-ofnac-ouvre-une-enqu%C3%AAte-anti-corruption-apr%C3%A8s-des-propos-d-ousmane-sonko"
+      },
+      "confirming_sources": [
+        {
+          "id": "f24-afr",
+          "name": "France 24 Afrique",
+          "tier": 1,
+          "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261224-s%C3%A9n%C3%A9gal-l-ofnac-ouvre-une-enqu%C3%AAte-anti-corruption-apr%C3%A8s-des-propos-d-ousmane-sonko"
+        },
+        {
+          "id": "rfi-afr",
+          "name": "RFI Afrique",
+          "tier": 1,
+          "url": "https://www.rfi.fr/fr/afrique/20261224-s%C3%A9n%C3%A9gal-une-enqu%C3%AAte-anti-corruption-ouverte-apr%C3%A8s-des-propos-d-ousmane-sonko"
+        },
+        {
+          "id": "ja",
+          "name": "Jeune Afrique",
+          "tier": 2,
+          "url": "https://www.jeuneafrique.com/1874072/politique/senegal-une-enquete-anti-corruption-ouverte-apres-des-propos-de-sonko/"
+        }
+      ],
+      "confirmation_count": 3
+    },
+    {
+      "id": "f3442da9f3",
+      "title": "Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border",
+      "summary": "Sudan’s army says drones have attacked from Ethiopian territory, stoking fears of a wider regional conflict.",
+      "country": "ETH",
+      "category": "POLITIQUE",
+      "severity": 3,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-24T18:01:52+00:00",
+      "lead_source": {
+        "id": "aljazeera",
+        "name": "Al Jazeera",
+        "tier": 1,
+        "url": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border?traffic_source=rss"
+      },
+      "confirming_sources": [
+        {
+          "id": "aljazeera",
+          "name": "Al Jazeera",
+          "tier": 1,
+          "url": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border?traffic_source=rss"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "02d684f771",
+      "title": "Guinée-Bissau :  coup d'État manqué de 2022,  neuf condamnés graciés",
+      "summary": "En 2022, le palais du gouvernement avait été attaqué pendant une réunion du Conseil des ministres présidée par le président de l’époque, Umaro Sissoco Embalo.",
+      "country": "GIN",
+      "category": "POLITIQUE",
+      "severity": 3,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [
+        "POLITICAL_VIOLENCE"
+      ],
+      "lang": "fr",
+      "published": "2026-12-24T17:22:35+00:00",
+      "lead_source": {
+        "id": "afnews-fr",
+        "name": "Africanews FR",
+        "tier": 2,
+        "url": "http://fr.africanews.com/2026/12/24/guinee-bissau-coup-detat-manque-de-2022-neuf-condamnes-gracies/"
+      },
+      "confirming_sources": [
+        {
+          "id": "afnews-fr",
+          "name": "Africanews FR",
+          "tier": 2,
+          "url": "http://fr.africanews.com/2026/12/24/guinee-bissau-coup-detat-manque-de-2022-neuf-condamnes-gracies/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
       "id": "29f0088769",
       "title": "Ebola : le Kenya annonce la fin de l’épidémie sur son territoire",
       "summary": "🇰🇪 Le Kenya déclare la fin de l’épidémie d’Ebola sur son sol. L’annonce intervient 42 jours après la sortie de l’hôpital du dernier patient recensé.",
@@ -1850,40 +2025,6 @@
           "name": "France 24 Afrique",
           "tier": 1,
           "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-ebola-le-kenya-annonce-la-fin-de-l-%C3%A9pid%C3%A9mie-sur-son-territoire"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "c0ad4bfb1b",
-      "title": "Huge fire rips through hundreds of homes in Cape Town",
-      "summary": "A massive fire has torn through an informal settlement in Cape Town, South Africa, destroying hundreds of homes.",
-      "country": "ZAF",
-      "category": "SINISTRE",
-      "severity": 3,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [
-        "PROPERTY"
-      ],
-      "lang": "en",
-      "published": "2026-12-24T13:18:14+00:00",
-      "lead_source": {
-        "id": "aljazeera",
-        "name": "Al Jazeera",
-        "tier": 1,
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/huge-fire-rips-through-hundreds-of-homes-in-cape-town?traffic_source=rss"
-      },
-      "confirming_sources": [
-        {
-          "id": "aljazeera",
-          "name": "Al Jazeera",
-          "tier": 1,
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/huge-fire-rips-through-hundreds-of-homes-in-cape-town?traffic_source=rss"
         }
       ],
       "confirmation_count": 1
@@ -2225,38 +2366,6 @@
           "name": "Club of Mozambique",
           "tier": 2,
           "url": "https://clubofmozambique.com/news/mozambique-pemba-residents-call-for-ban-on-fireworks-due-to-insecurity/"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "a308bc9689",
-      "title": "Législatives au Cameroun: des victoires pour l'opposition au Conseil constitutionnel, malgré le rejet de la liste Kamto",
-      "summary": "Le Conseil constitutionnel a clos ses travaux mardi 22 décembre, et a rendu au total 124 décisions. La plus marquante aura été le rejet de la liste de Maurice Kamto. Mais on peut aussi signaler, dans l'ensemble, plusieurs victoires de partis de l'opposition dont les listes étaient attaquées par le Rassemblement démocratique du peuple camerounais (RDPC) dans plusieurs circonscriptions.",
-      "country": "CMR",
-      "category": "POLITIQUE",
-      "severity": 3,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "fr",
-      "published": "2026-12-23T11:36:02+00:00",
-      "lead_source": {
-        "id": "rfi-afr",
-        "name": "RFI Afrique",
-        "tier": 1,
-        "url": "https://www.rfi.fr/fr/afrique/20261223-l%C3%A9gislatives-au-cameroun-des-victoires-pour-l-opposition-au-conseil-constitutionnel-malgr%C3%A9-le-rejet-de-la-liste-kamto"
-      },
-      "confirming_sources": [
-        {
-          "id": "rfi-afr",
-          "name": "RFI Afrique",
-          "tier": 1,
-          "url": "https://www.rfi.fr/fr/afrique/20261223-l%C3%A9gislatives-au-cameroun-des-victoires-pour-l-opposition-au-conseil-constitutionnel-malgr%C3%A9-le-rejet-de-la-liste-kamto"
         }
       ],
       "confirmation_count": 1
@@ -2716,38 +2825,6 @@
           "name": "AllAfrica · Ouganda",
           "tier": 2,
           "url": "https://allafrica.com/stories/202612240472.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "b0120e5e11",
-      "title": "Sénégal : une enquête anti-corruption ouverte après des propos de Sonko",
-      "summary": "L’office sénégalais de lutte contre la corruption (Ofnac) a annoncé l’ouverture d’une enquête après que l’opposant et président de l’Assemblée nationale Ousmane Sonko a affirmé avoir fait l’objet d’une offre d’argent lorsqu’il était Premier ministre.",
-      "country": "SEN",
-      "category": "AUTRE",
-      "severity": 2,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "fr",
-      "published": "2026-12-24T11:09:21+00:00",
-      "lead_source": {
-        "id": "ja",
-        "name": "Jeune Afrique",
-        "tier": 2,
-        "url": "https://www.jeuneafrique.com/1874072/politique/senegal-une-enquete-anti-corruption-ouverte-apres-des-propos-de-sonko/"
-      },
-      "confirming_sources": [
-        {
-          "id": "ja",
-          "name": "Jeune Afrique",
-          "tier": 2,
-          "url": "https://www.jeuneafrique.com/1874072/politique/senegal-une-enquete-anti-corruption-ouverte-apres-des-propos-de-sonko/"
         }
       ],
       "confirmation_count": 1
@@ -3457,40 +3534,6 @@
       "confirmation_count": 2
     },
     {
-      "id": "b29e980732",
-      "title": "Madagascar: l’État affiche son intention d’exploiter et de transformer l'uranium",
-      "summary": "Madagascar veut exploiter son uranium pour produire de l'électricité. L'annonce a été faite lundi 21 décembre par l'Office des mines nationales et des industries stratégiques, qui fêtait ses 50 ans. Cet organisme public gère les ressources stratégiques du pays, comme le pétrole et certains minerais. Il parle désormais de petits réacteurs nucléaires, une première pour la Grande Île. Mais à ce stade, il n'avance ni réserves chiffrées, ni calendrier, ni partenaires. Et le…",
-      "country": "MDG",
-      "category": "ECONOMIE",
-      "severity": 2,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [
-        "ENERGY"
-      ],
-      "lang": "fr",
-      "published": "2026-12-23T12:41:40+00:00",
-      "lead_source": {
-        "id": "rfi-afr",
-        "name": "RFI Afrique",
-        "tier": 1,
-        "url": "https://www.rfi.fr/fr/afrique/20261223-madagascar-l-%C3%A9tat-affiche-son-intention-d-exploiter-et-de-transformer-l-uranium"
-      },
-      "confirming_sources": [
-        {
-          "id": "rfi-afr",
-          "name": "RFI Afrique",
-          "tier": 1,
-          "url": "https://www.rfi.fr/fr/afrique/20261223-madagascar-l-%C3%A9tat-affiche-son-intention-d-exploiter-et-de-transformer-l-uranium"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "50dfc85d99",
       "title": "New Yas Report Highlights Digital Economy Growth",
       "summary": "[Daily News] Dar es Salaam -- YAS Tanzania processed 65tri/- in transactions through its Mixx platform last year, highlighting how expanding digital financial services continue to deepen financial inclusion nationwide.",
@@ -3657,6 +3700,40 @@
       "confirmation_count": 2
     },
     {
+      "id": "fa58d26ea1",
+      "title": "Dr Magembe Calls On NHIF to Accelerate Enrolment,Public Awareness On the Health Scheme",
+      "summary": "[Daily News] Dodoma -- THE Permanent Secretary in the Ministry of Health, Dr Grace Magembe, has urged the National Health Insurance Fund (NHIF) to intensify public awareness campaigns on Universal Health Insurance while accelerating enrolment to increase public understanding and the number of people joining the scheme.",
+      "country": "TZA",
+      "category": "AUTRE",
+      "severity": 2,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [
+        "HEALTH"
+      ],
+      "lang": "en",
+      "published": "2026-12-22T15:36:56+00:00",
+      "lead_source": {
+        "id": "aa-tza",
+        "name": "AllAfrica · Tanzanie",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612220482.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-tza",
+          "name": "AllAfrica · Tanzanie",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612220482.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
       "id": "58f91cbbed",
       "title": "Guinée : le pouvoir de Doumbouya conforté par les sénatoriales",
       "summary": "La Génération pour la modernité et le développement (GMD), mouvement qui soutient le président, a remporté 38 des 54 sièges électifs du nouveau Sénat, selon les résultats annoncés lundi 21 décembre par la Direction générale des élections.",
@@ -3684,38 +3761,6 @@
           "name": "Africanews FR",
           "tier": 2,
           "url": "http://fr.africanews.com/2026/12/22/guinee-le-pouvoir-de-doumbouya-conforte-par-les-senatoriales/"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "06f5135a9a",
-      "title": "Nigeria's state police law brings hope of crackdown on widespread violence",
-      "summary": "Earlier this month, Nigerian President Bola Ahmed Tinubu signed a landmark bill establishing state police forces into law, a move authorities and citizens hope will help tackle the country's widespread violence.",
-      "country": "NGA",
-      "category": "REGULATION",
-      "severity": 2,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-22T13:59:38+00:00",
-      "lead_source": {
-        "id": "afnews-en",
-        "name": "Africanews",
-        "tier": 2,
-        "url": "http://www.africanews.com/2026/12/22/nigerias-state-police-law-brings-hope-of-crackdown-on-widespread-violence/"
-      },
-      "confirming_sources": [
-        {
-          "id": "afnews-en",
-          "name": "Africanews",
-          "tier": 2,
-          "url": "http://www.africanews.com/2026/12/22/nigerias-state-police-law-brings-hope-of-crackdown-on-widespread-violence/"
         }
       ],
       "confirmation_count": 1
@@ -3780,38 +3825,6 @@
           "name": "AllAfrica · Mozambique",
           "tier": 2,
           "url": "https://allafrica.com/stories/202612220223.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "d03edee672",
-      "title": "Six otages chinois enlevés au Mali ont été remis aux autorités algériennes",
-      "summary": "Le ministère algérien de la Défense a annoncé, lundi 21 décembre, la prise en charge de six ressortissants chinois enlevés au Mali depuis plus d’un an par un groupe armé affilié à l’État islamique au Sahel. Les circonstances de leur libération n’ont pas été précisées.",
-      "country": "DZA",
-      "category": "AUTRE",
-      "severity": 2,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "fr",
-      "published": "2026-12-22T06:38:06+00:00",
-      "lead_source": {
-        "id": "afnews-fr",
-        "name": "Africanews FR",
-        "tier": 2,
-        "url": "http://fr.africanews.com/2026/12/22/six-otages-chinois-enleves-au-mali-ont-ete-remis-aux-autorites-algeriennes/"
-      },
-      "confirming_sources": [
-        {
-          "id": "afnews-fr",
-          "name": "Africanews FR",
-          "tier": 2,
-          "url": "http://fr.africanews.com/2026/12/22/six-otages-chinois-enleves-au-mali-ont-ete-remis-aux-autorites-algeriennes/"
         }
       ],
       "confirmation_count": 1
@@ -4885,6 +4898,366 @@
       "confirmation_count": 1
     },
     {
+      "id": "9d62d4e8e1",
+      "title": "CHRISTMAS EVE KILLING: Police follow leads after Shauwn Mkhize’s influencer stepdaughter is murdered in Joburg",
+      "summary": "Sbahle Mpisane, stepdaughter of Shauwn Mkhize, has been found stabbed to death in Johannesburg, months after posting online about an apparent stalker she feared might kill her.",
+      "country": "ZAF",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-24T21:06:32+00:00",
+      "lead_source": {
+        "id": "daily-mav",
+        "name": "Daily Maverick",
+        "tier": 2,
+        "url": "https://www.dailymaverick.co.za/article/2026-12-24-police-follow-leads-after-shauwn-mkhizes-influencer-stepdaughter-is-murdered-in-joburg/"
+      },
+      "confirming_sources": [
+        {
+          "id": "daily-mav",
+          "name": "Daily Maverick",
+          "tier": 2,
+          "url": "https://www.dailymaverick.co.za/article/2026-12-24-police-follow-leads-after-shauwn-mkhizes-influencer-stepdaughter-is-murdered-in-joburg/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "d66c684a7b",
+      "title": "CHILDREN FROM THE ASHES OP-ED: Holocaust centre should have courage of Jewish hero it honours and speak on Gaza",
+      "summary": "As Cape Town’s Jewish Museum and Holocaust and Genocide Centre honour the ‘children from the ashes’ of Eastern Europe, their refusal to acknowledge the children living and dying in the ashes of Gaza betrays the promise of ‘never again’.",
+      "country": "ZAF",
+      "category": "ECONOMIE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [
+        "ENERGY"
+      ],
+      "lang": "en",
+      "published": "2026-12-24T21:03:20+00:00",
+      "lead_source": {
+        "id": "daily-mav",
+        "name": "Daily Maverick",
+        "tier": 2,
+        "url": "https://www.dailymaverick.co.za/article/2026-12-24-holocaust-centre-should-have-courage-of-jewish-hero-it-honours-and-speak-on-gaza/"
+      },
+      "confirming_sources": [
+        {
+          "id": "daily-mav",
+          "name": "Daily Maverick",
+          "tier": 2,
+          "url": "https://www.dailymaverick.co.za/article/2026-12-24-holocaust-centre-should-have-courage-of-jewish-hero-it-honours-and-speak-on-gaza/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "318e39458d",
+      "title": "Ouganda: «Muhoozi Kainerugaba finit l'année avec une consécration officielle du parti au pouvoir»",
+      "summary": "En Ouganda, le président Yoweri Museveni ne briguera pas de huitième mandat. La direction du parti présidentiel, le Mouvement de résistance nationale (NRM), a donné son feu vert à la candidature de son fils, le général Muhoozi Kainerugaba, à l'élection présidentielle de 2031. S'il est loin de faire l'unanimité, y compris dans son propre camp, la voie de la présidence lui semble toute tracée selon l'invitée d'Afrique midi, Florence Brisset-Foucault, maîtresse de conférence…",
+      "country": "UGA",
+      "category": "POLITIQUE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2026-12-24T19:41:08+00:00",
+      "lead_source": {
+        "id": "rfi-afr",
+        "name": "RFI Afrique",
+        "tier": 1,
+        "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-afrique-midi/20261224-ouganda-muhoozi-kainerugaba-finit-l-ann%C3%A9e-avec-une-cons%C3%A9cration-officielle-du-parti-au-pouvoir"
+      },
+      "confirming_sources": [
+        {
+          "id": "rfi-afr",
+          "name": "RFI Afrique",
+          "tier": 1,
+          "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-afrique-midi/20261224-ouganda-muhoozi-kainerugaba-finit-l-ann%C3%A9e-avec-une-cons%C3%A9cration-officielle-du-parti-au-pouvoir"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "8ee3c76c92",
+      "title": "Le Nigéria ferme sa frontière avec le Niger face à l'afflux des réfugiés Mahamid",
+      "summary": "🇳🇬 Le Nigeria ferme partiellement sa frontière avec le Niger. Abuja ne veut plus accueillir de réfugiés arabes Mahamid, cette communauté expulsée du Niger qui l'accuse de soutenir des groupes djihadistes armés.",
+      "country": "NGA",
+      "category": "POLITIQUE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [
+        "POLITICAL_VIOLENCE"
+      ],
+      "lang": "fr",
+      "published": "2026-12-24T18:08:38+00:00",
+      "lead_source": {
+        "id": "f24-afr",
+        "name": "France 24 Afrique",
+        "tier": 1,
+        "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-le-nig%C3%A9ria-ferme-sa-fronti%C3%A8re-avec-le-niger-face-%C3%A0-l-afflux-des-r%C3%A9fugi%C3%A9s-mahamid"
+      },
+      "confirming_sources": [
+        {
+          "id": "f24-afr",
+          "name": "France 24 Afrique",
+          "tier": 1,
+          "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-le-nig%C3%A9ria-ferme-sa-fronti%C3%A8re-avec-le-niger-face-%C3%A0-l-afflux-des-r%C3%A9fugi%C3%A9s-mahamid"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "5f7fdac2bd",
+      "title": "En Centrafrique, l’improbable dialogue de Faustin-Archange Touadéra",
+      "summary": "Déterminé à organiser un dialogue avec l’opposition et les mouvements rebelles début 2027, le président centrafricain se heurte pour le moment aux réticences de ses adversaires, qui font aussi leurs propres calculs politiques.",
+      "country": "CAF",
+      "category": "POLITIQUE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [
+        "POLITICAL_VIOLENCE"
+      ],
+      "lang": "fr",
+      "published": "2026-12-24T17:55:00+00:00",
+      "lead_source": {
+        "id": "ja",
+        "name": "Jeune Afrique",
+        "tier": 2,
+        "url": "https://www.jeuneafrique.com/1873837/politique/en-centrafrique-limprobable-dialogue-de-faustin-archange-touadera/"
+      },
+      "confirming_sources": [
+        {
+          "id": "ja",
+          "name": "Jeune Afrique",
+          "tier": 2,
+          "url": "https://www.jeuneafrique.com/1873837/politique/en-centrafrique-limprobable-dialogue-de-faustin-archange-touadera/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "62db1599be",
+      "title": "Morocco Zoo Celebrates First-Ever Birth of Endangered Hyacinth Macaw",
+      "summary": "The zoo hopes the successful birth will pave the way for further breeding in the coming years.",
+      "country": "MAR",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-24T17:47:12+00:00",
+      "lead_source": {
+        "id": "afnews-en",
+        "name": "Africanews",
+        "tier": 2,
+        "url": "http://www.africanews.com/2026/12/24/morocco-zoo-celebrates-first-ever-birth-of-endangered-hyacinth-macaw/"
+      },
+      "confirming_sources": [
+        {
+          "id": "afnews-en",
+          "name": "Africanews",
+          "tier": 2,
+          "url": "http://www.africanews.com/2026/12/24/morocco-zoo-celebrates-first-ever-birth-of-endangered-hyacinth-macaw/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "63a4f18cd0",
+      "title": "Ouganda : Muhoozi Kainerugaba, chef de l’armée et fils du président Museveni, désigné comme successeur",
+      "summary": "La direction du parti du président Yoweri Museveni a finalement adoubé pour lui succéder son fils et dauphin désigné Muhoozi Kainerugaba, chef de l’armée, ont indiqué ce 24 décembre cinq de ses membres.",
+      "country": "UGA",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2026-12-24T17:29:26+00:00",
+      "lead_source": {
+        "id": "ja",
+        "name": "Jeune Afrique",
+        "tier": 2,
+        "url": "https://www.jeuneafrique.com/1874097/politique/ouganda-muhoozi-kainerugaba-chef-de-larmee-et-fils-du-president-museveni-designe-comme-successeur/"
+      },
+      "confirming_sources": [
+        {
+          "id": "ja",
+          "name": "Jeune Afrique",
+          "tier": 2,
+          "url": "https://www.jeuneafrique.com/1874097/politique/ouganda-muhoozi-kainerugaba-chef-de-larmee-et-fils-du-president-museveni-designe-comme-successeur/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "668c9185af",
+      "title": "What Africa can learn from Latin America in building economic resilience {Business Africa}}",
+      "summary": "What can Africa learn from Latin America in its quest for economic resilience and in the Sahel, Mauritania is fighting desertification and rebuilding livelihoods by restoring degraded farmland.",
+      "country": "MRT",
+      "category": "ECONOMIE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-24T17:12:17+00:00",
+      "lead_source": {
+        "id": "afnews-en",
+        "name": "Africanews",
+        "tier": 2,
+        "url": "http://www.africanews.com/2026/12/24/what-africa-can-learn-from-latin-america-in-building-economic-resilience-business-africa/"
+      },
+      "confirming_sources": [
+        {
+          "id": "afnews-en",
+          "name": "Africanews",
+          "tier": 2,
+          "url": "http://www.africanews.com/2026/12/24/what-africa-can-learn-from-latin-america-in-building-economic-resilience-business-africa/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "1c581eb7e1",
+      "title": "Why is Ethiopia demanding Egypt pay $22.5bn for Nile water projects?",
+      "summary": "Addis Ababa accuses Cairo of blocking funding for water projects, including Africa's biggest hydroelectric plant.",
+      "country": "ETH",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-24T16:57:21+00:00",
+      "lead_source": {
+        "id": "aljazeera",
+        "name": "Al Jazeera",
+        "tier": 1,
+        "url": "https://www.aljazeera.com/news/2026/12/24/why-is-ethiopia-demanding-egypt-pay-22-5bn-for-nile-water-projects?traffic_source=rss"
+      },
+      "confirming_sources": [
+        {
+          "id": "aljazeera",
+          "name": "Al Jazeera",
+          "tier": 1,
+          "url": "https://www.aljazeera.com/news/2026/12/24/why-is-ethiopia-demanding-egypt-pay-22-5bn-for-nile-water-projects?traffic_source=rss"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "e6bf367dce",
+      "title": "Ethio Telecom Expands EV Charging Network",
+      "summary": "Ethio telecom has commissioned its fifth ultra-fast electric vehicle (EV) charging station in Addis Ababa, expanding Ethiopia’s charging infrastructure ahead...\nSource",
+      "country": "ETH",
+      "category": "INFRASTRUCTURE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [
+        "AUTO"
+      ],
+      "lang": "en",
+      "published": "2026-12-24T16:28:13+00:00",
+      "lead_source": {
+        "id": "cio-afr",
+        "name": "CIO Africa",
+        "tier": 2,
+        "url": "https://cioafrica.co/ethio-telecom-expands-ev-charging-network/"
+      },
+      "confirming_sources": [
+        {
+          "id": "cio-afr",
+          "name": "CIO Africa",
+          "tier": 2,
+          "url": "https://cioafrica.co/ethio-telecom-expands-ev-charging-network/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "9439b74530",
+      "title": "Nigeria : Lagos devient la capitale des festivités avec le « Detty December »",
+      "summary": "À Lagos, décembre est désormais synonyme de fêtes, de concerts et de nuits animées. La capitale économique du Nigeria se transforme en une immense scène festive à ciel ouvert avec le « Detty December », un rendez-vous annuel qui attire des milliers de visiteurs.",
+      "country": "NGA",
+      "category": "ECONOMIE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2026-12-24T16:23:26+00:00",
+      "lead_source": {
+        "id": "afnews-fr",
+        "name": "Africanews FR",
+        "tier": 2,
+        "url": "http://fr.africanews.com/2026/12/24/nigeria-lagos-devient-la-capitale-des-festivites-avec-le-detty-december/"
+      },
+      "confirming_sources": [
+        {
+          "id": "afnews-fr",
+          "name": "Africanews FR",
+          "tier": 2,
+          "url": "http://fr.africanews.com/2026/12/24/nigeria-lagos-devient-la-capitale-des-festivites-avec-le-detty-december/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
       "id": "8d2ee6170b",
       "title": "L’éditorial de Bassirou SARR, Ministre sénégalais chargé du Budget",
       "summary": "Dans cet éditorial, Bassirou Sarr, ministre chargé du Budget du Sénégal, expose sa stratégie de transparence, de redressement budgétaire et de relance.",
@@ -4912,38 +5285,6 @@
           "name": "Financial Afrik",
           "tier": 2,
           "url": "https://www.financialafrik.com/2026/12/24/senegal-nouveau-chapitre-economique-bassirou-sarr/"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "668c9185af",
-      "title": "What Africa can learn from Latin America in building economic resilience {Business Africa}}",
-      "summary": "What can Africa learn from Latin America in its quest for economic resilience and in the Sahel, Mauritania is fighting desertification and rebuilding livelihoods by restoring degraded farmland.",
-      "country": "MRT",
-      "category": "ECONOMIE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-24T15:14:55+00:00",
-      "lead_source": {
-        "id": "afnews-en",
-        "name": "Africanews",
-        "tier": 2,
-        "url": "http://www.africanews.com/2026/12/24/what-africa-can-learn-from-latin-america-in-building-economic-resilience-business-africa/"
-      },
-      "confirming_sources": [
-        {
-          "id": "afnews-en",
-          "name": "Africanews",
-          "tier": 2,
-          "url": "http://www.africanews.com/2026/12/24/what-africa-can-learn-from-latin-america-in-building-economic-resilience-business-africa/"
         }
       ],
       "confirmation_count": 1
@@ -6311,38 +6652,6 @@
           "name": "France 24 Afrique",
           "tier": 1,
           "url": "https://www.france24.com/fr/vid%C3%A9o/20261224-sommet-de-l-aes-la-tentative-de-rapprochement-de-pays-europ%C3%A9ens-critiqu%C3%A9e"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "7db149e8a1",
-      "title": "Burkina Faso, Mali, Niger warn against plots to ‘destabilise’ AES alliance",
-      "summary": "Military leaders of Burkina Faso, Mali and Niger have vowed to fight attempts to ‘destabilise’ their AES alliance.",
-      "country": "BFA",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-24T12:00:14+00:00",
-      "lead_source": {
-        "id": "aljazeera",
-        "name": "Al Jazeera",
-        "tier": 1,
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/burkina-faso-mali-niger-warn-against-plots-to-destabilise-aes-alliance?traffic_source=rss"
-      },
-      "confirming_sources": [
-        {
-          "id": "aljazeera",
-          "name": "Al Jazeera",
-          "tier": 1,
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/burkina-faso-mali-niger-warn-against-plots-to-destabilise-aes-alliance?traffic_source=rss"
         }
       ],
       "confirmation_count": 1
@@ -8519,38 +8828,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "42cb7f09a9",
-      "title": "L'Afrique pousse pour une convention fiscale de l'ONU contraignante",
-      "summary": "Une convention fiscale internationale est en négociation sous l'égide de l'ONU. Après un round à Nairobi en décembre, les pays africains, qui perdent chaque année des milliards de dollars à cause d'une fiscalité inefficace, plaident pour des règles contraignantes.",
-      "country": "KEN",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": "FISCALITE",
-      "legal_status": null,
-      "regulatory": true,
-      "fdi": false,
-      "sectors": [],
-      "lang": "fr",
-      "published": "2026-12-23T23:59:03+00:00",
-      "lead_source": {
-        "id": "rfi-afr",
-        "name": "RFI Afrique",
-        "tier": 1,
-        "url": "https://www.rfi.fr/fr/podcasts/afrique-%C3%A9conomie/20261223-l-afrique-pousse-pour-une-convention-fiscale-de-l-onu-contraignante"
-      },
-      "confirming_sources": [
-        {
-          "id": "rfi-afr",
-          "name": "RFI Afrique",
-          "tier": 1,
-          "url": "https://www.rfi.fr/fr/podcasts/afrique-%C3%A9conomie/20261223-l-afrique-pousse-pour-une-convention-fiscale-de-l-onu-contraignante"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "4af1b7244f",
       "title": "RDC: le gouvernement et la CNDH réagissent aux accusations d'enlèvements, détentions arbitraires et tortures",
       "summary": "En République démocratique du Congo (RDC), les accusations de détentions secrètes et de traitements inhumains au sein du Palais de marbre, à Kinshasa, suscitent de vives réactions. Une trentaine de personnes y seraient détenues, certaines depuis plusieurs mois, voire plusieurs années, selon leurs avocats et leurs propres témoignages à travers des images virales tournées depuis ce lieu de détention secrète. Après la diffusion de vidéos devenues virales, le gouvernement et…",
@@ -9452,38 +9729,6 @@
           "name": "France 24 Afrique",
           "tier": 1,
           "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-malawi-le-pari-des-mines-artisanales-pour-transformer-l-or-en-billets-verts"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "6993765b34",
-      "title": "RDC: une plainte déposée en Belgique pour enlèvements, détentions arbitraires et tortures",
-      "summary": "Une plainte a été déposée en Belgique, par 30 plaignants, pour des faits de torture, d'enlèvement et de détention arbitraire qui seraient survenus dans des locaux secrets de la présidence congolaise. Ce dossier est porté par les avocats Bernard Maingain et Hervé Diakiese, qui mettent en cause le frère du chef de l'État, Jacques Tshisekedi, responsable de la sécurité de la présidence, et évoquent une possible responsabilité pénale du chef de l’État, Félix Tshisekedi.",
-      "country": "COD",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "fr",
-      "published": "2026-12-23T12:03:22+00:00",
-      "lead_source": {
-        "id": "rfi-afr",
-        "name": "RFI Afrique",
-        "tier": 1,
-        "url": "https://www.rfi.fr/fr/afrique/20261223-enl%C3%A8vements-d%C3%A9tentions-arbitraires-tortures-une-plainte-d%C3%A9pos%C3%A9e-en-belgique-cible-f%C3%A9lix-tshisekedi-et-son-fr%C3%A8re"
-      },
-      "confirming_sources": [
-        {
-          "id": "rfi-afr",
-          "name": "RFI Afrique",
-          "tier": 1,
-          "url": "https://www.rfi.fr/fr/afrique/20261223-enl%C3%A8vements-d%C3%A9tentions-arbitraires-tortures-une-plainte-d%C3%A9pos%C3%A9e-en-belgique-cible-f%C3%A9lix-tshisekedi-et-son-fr%C3%A8re"
         }
       ],
       "confirmation_count": 1
@@ -10890,40 +11135,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "eed291b48e",
-      "title": "NOXIOUS AIR: Punishing pong still plagues Pinelands despite R284m sewerage works upgrade",
-      "summary": "For years, the City of Cape Town has denied the presence of a noxious odour along the southern edge of Pinelands – which can be smelt from the highway – as official complaints pile up, along with residents’ reports of chronic conditions. A R284-million upgrade to the facility suspected of causing the stench hasn’t helped either.",
-      "country": "ZAF",
-      "category": "INFRASTRUCTURE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [
-        "CONSTRUCTION"
-      ],
-      "lang": "en",
-      "published": "2026-12-22T19:23:13+00:00",
-      "lead_source": {
-        "id": "daily-mav",
-        "name": "Daily Maverick",
-        "tier": 2,
-        "url": "https://www.dailymaverick.co.za/article/2026-12-22-punishing-pong-still-plagues-pinelands-despite-r284m-sewerage-works-upgrade/"
-      },
-      "confirming_sources": [
-        {
-          "id": "daily-mav",
-          "name": "Daily Maverick",
-          "tier": 2,
-          "url": "https://www.dailymaverick.co.za/article/2026-12-22-punishing-pong-still-plagues-pinelands-despite-r284m-sewerage-works-upgrade/"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "27bbff4b04",
       "title": "Guinée équatoriale : pourquoi Obiang a fait libérer Baltasar Ebang Engonga et Ruslan Obiang Nsue",
       "summary": "En l’espace de quelques jours, Ruslan Obiang Nsue et Baltasar Ebang Engonga, dit Bello, respectivement fils et neveu du chef de l’État équato-guinéen, ont recouvré la liberté. Des décisions éminemment politiques, au-delà des motifs judiciaires invoqués.",
@@ -11184,6 +11395,72 @@
       "confirmation_count": 1
     },
     {
+      "id": "2773837a2f",
+      "title": "AfDB Urban Fund Catalyses $694m Across Africa",
+      "summary": "[Daily News] Africa -- EARLY-STAGE project preparation under the African Development Bank's (AfDB) Urban and Municipal Development Fund (UMDF) has unlocked approximately 694 million US dollars in downstream infrastructure financing, proving how targeted technical assistance can bridge Africa's municipal funding gap.",
+      "country": "TZA",
+      "category": "INFRASTRUCTURE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": true,
+      "sectors": [
+        "CONSTRUCTION"
+      ],
+      "lang": "en",
+      "published": "2026-12-22T15:38:31+00:00",
+      "lead_source": {
+        "id": "aa-tza",
+        "name": "AllAfrica · Tanzanie",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612220486.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-tza",
+          "name": "AllAfrica · Tanzanie",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612220486.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "c9a09f8ec7",
+      "title": "Tanzania Bolsters Its Healthcare Preparedness in Venues to Host Afcon Matches",
+      "summary": "[Daily News] Arusha -- THE Ministry of Health's AFCON Health Committee has continued inspecting healthcare preparedness at venues earmarked to host the 2027 Africa Cup of Nations (AFCON) matches and training sessions in Arusha Region.",
+      "country": "TZA",
+      "category": "INFRASTRUCTURE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-22T15:37:45+00:00",
+      "lead_source": {
+        "id": "aa-tza",
+        "name": "AllAfrica · Tanzanie",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612220484.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-tza",
+          "name": "AllAfrica · Tanzanie",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612220484.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
       "id": "fcd4628420",
       "title": "Clean Cooking Reshapes Household Energy Economics",
       "summary": "[Daily News] Ruvuma -- FOR many households, small daily charcoal purchases can gradually take a significant share of income. Liquefied Petroleum Gas (LPG), often considered expensive because refilling requires a larger upfront payment, can prove more economical over time, depending on household size and consumption.",
@@ -11245,102 +11522,6 @@
           "name": "AllAfrica · Maroc",
           "tier": 2,
           "url": "https://allafrica.com/stories/202612220446.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "499c1aa030",
-      "title": "Allies of Guinea's Doumbouya win majority in first-ever senate vote",
-      "summary": "Allies of Guinean President Mamady Doumbouya have won over two-thirds of seats up for grab in the country's first-ever senate elections, further tightening the leader's grip on power.",
-      "country": "GIN",
-      "category": "POLITIQUE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": "ADOPTE",
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-22T15:07:27+00:00",
-      "lead_source": {
-        "id": "afnews-en",
-        "name": "Africanews",
-        "tier": 2,
-        "url": "http://www.africanews.com/2026/12/22/allies-of-guineas-doumbouya-win-majority-in-first-ever-senate-vote/"
-      },
-      "confirming_sources": [
-        {
-          "id": "afnews-en",
-          "name": "Africanews",
-          "tier": 2,
-          "url": "http://www.africanews.com/2026/12/22/allies-of-guineas-doumbouya-win-majority-in-first-ever-senate-vote/"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "4702bfe842",
-      "title": "Nigeria partially shuts border with Niger as expelled nomads stream in",
-      "summary": "Nigerian authorities have partially closed the country's border with Niger after thousands of Arab nomads were expelled across the frontier by Niger's military government",
-      "country": "NGA",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-22T14:16:07+00:00",
-      "lead_source": {
-        "id": "afnews-en",
-        "name": "Africanews",
-        "tier": 2,
-        "url": "http://www.africanews.com/2026/12/22/nigeria-partially-shuts-border-with-niger-as-expelled-nomads-stream-in/"
-      },
-      "confirming_sources": [
-        {
-          "id": "afnews-en",
-          "name": "Africanews",
-          "tier": 2,
-          "url": "http://www.africanews.com/2026/12/22/nigeria-partially-shuts-border-with-niger-as-expelled-nomads-stream-in/"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "72d358b4ff",
-      "title": "Le Nigeria ferme sa frontière après l’expulsion de milliers de Mahamids du Niger",
-      "summary": "Nouvelle crispation à la frontière entre le Nigeria et le Niger. Abuja a décidé de fermer temporairement certains points de passage, après l’arrivée de milliers de nomades arabes expulsés par les autorités nigériennes.",
-      "country": "NGA",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "fr",
-      "published": "2026-12-22T13:49:17+00:00",
-      "lead_source": {
-        "id": "afnews-fr",
-        "name": "Africanews FR",
-        "tier": 2,
-        "url": "http://fr.africanews.com/2026/12/22/le-nigeria-ferme-sa-frontiere-apres-lexpulsion-de-milliers-de-mahamids-du-niger/"
-      },
-      "confirming_sources": [
-        {
-          "id": "afnews-fr",
-          "name": "Africanews FR",
-          "tier": 2,
-          "url": "http://fr.africanews.com/2026/12/22/le-nigeria-ferme-sa-frontiere-apres-lexpulsion-de-milliers-de-mahamids-du-niger/"
         }
       ],
       "confirmation_count": 1
@@ -11634,38 +11815,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "7307f0f680",
-      "title": "Kinshasa accuse le Rwanda de déployer des mercenaires « blancs » en RDC",
-      "summary": "Le porte-parole de l’armée congolaise affirme que des mercenaires étrangers, dont des hommes blancs, combattent aux côtés des forces rwandaises en territoire congolais.",
-      "country": "COD",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "fr",
-      "published": "2026-12-22T10:09:14+00:00",
-      "lead_source": {
-        "id": "afnews-fr",
-        "name": "Africanews FR",
-        "tier": 2,
-        "url": "http://fr.africanews.com/2026/12/22/kinshasa-accuse-le-rwanda-de-deployer-des-mercenaires-blancs-en-rdc/"
-      },
-      "confirming_sources": [
-        {
-          "id": "afnews-fr",
-          "name": "Africanews FR",
-          "tier": 2,
-          "url": "http://fr.africanews.com/2026/12/22/kinshasa-accuse-le-rwanda-de-deployer-des-mercenaires-blancs-en-rdc/"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "58e5b1f1c5",
       "title": "Algérie : Kamel El Bouchi condamné à la perpétuité dans l’affaire des 701 kg de cocaïne",
       "summary": "La saisie, en 2018, d’une importante cargaison de cocaïne à Oran avait entraîné l’arrestation du chef du trafic, mais aussi la chute des nombreux hauts responsables politiques, militaires et policiers qui le couvraient. L’affaire vient de trouver son épilogue.",
@@ -11693,41 +11842,6 @@
           "name": "Jeune Afrique",
           "tier": 2,
           "url": "https://www.jeuneafrique.com/1873052/politique/algerie-kamel-el-bouchi-condamne-a-la-perpetuite-dans-laffaire-des-701-kg-de-cocaine/"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "3585a7297d",
-      "title": "Kinshasa accuses Rwanda of using mercenaries as rebels approach key city",
-      "summary": "Congolese army spokesperson General Sylvain Ekenge says the Rwanda-backed anti-government Front for the Refoundation of the Nation (FRN, formerly known as M23) rebel group is using \"white mercenaries\" and \"African mercenaries\", \"backed by drones, tanks and armoured vehicles\"",
-      "country": "COD",
-      "category": "POLITIQUE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [
-        "AUTO",
-        "POLITICAL_VIOLENCE"
-      ],
-      "lang": "en",
-      "published": "2026-12-22T10:06:39+00:00",
-      "lead_source": {
-        "id": "afnews-en",
-        "name": "Africanews",
-        "tier": 2,
-        "url": "http://www.africanews.com/2026/12/22/kinshasa-accuses-rwanda-of-using-mercenaries-as-rebels-approach-key-city/"
-      },
-      "confirming_sources": [
-        {
-          "id": "afnews-en",
-          "name": "Africanews",
-          "tier": 2,
-          "url": "http://www.africanews.com/2026/12/22/kinshasa-accuses-rwanda-of-using-mercenaries-as-rebels-approach-key-city/"
         }
       ],
       "confirmation_count": 1
@@ -11829,106 +11943,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "580febdce4",
-      "title": "ORCI Ends Long Wait for Cancer Surgery",
-      "summary": "[Daily News] Dar es Salaam -- Cancer patients who previously faced long waits for surgical procedures can now access the services at the Ocean Road Cancer Institute (ORCI), which has introduced cancer surgery for the first time.",
-      "country": "TZA",
-      "category": "SANTE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-22T05:36:07+00:00",
-      "lead_source": {
-        "id": "aa-tza",
-        "name": "AllAfrica · Tanzanie",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612220095.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-tza",
-          "name": "AllAfrica · Tanzanie",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612220095.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "e849ffbe64",
-      "title": "Maximise Airport Investment, Minister Tells Tanzania Airports Authority",
-      "summary": "[Daily News] Shinyanga -- FINANCE Minister Ambassador Khamis Mussa Omar has called on the Tanzania Airports Authority (TAA) to work with aviation stakeholders to ensure the timely commencement of operations at the new Shinyanga Airport and maximise the economic and social benefits of the 71bn/- investment.",
-      "country": "TZA",
-      "category": "ECONOMIE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [
-        "AVIATION"
-      ],
-      "lang": "en",
-      "published": "2026-12-22T05:36:04+00:00",
-      "lead_source": {
-        "id": "aa-tza",
-        "name": "AllAfrica · Tanzanie",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612220094.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-tza",
-          "name": "AllAfrica · Tanzanie",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612220094.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "6272b984cc",
-      "title": "Tanzania-Burundi SGR - Major Boost for Regional Trade",
-      "summary": "[Daily News] Burundi -- TANZANIA and Burundi are advancing a 300-kilometre Standard Gauge Railway (SGR) project expected to strengthen regional trade, improve access to the Port of Dar es Salaam and reduce the cost and time of transporting goods across the Great Lakes region.",
-      "country": "TZA",
-      "category": "INFRASTRUCTURE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [
-        "MARINE_TRANSPORT"
-      ],
-      "lang": "en",
-      "published": "2026-12-22T05:36:03+00:00",
-      "lead_source": {
-        "id": "aa-tza",
-        "name": "AllAfrica · Tanzanie",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612220093.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-tza",
-          "name": "AllAfrica · Tanzanie",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612220093.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "ec107dc175",
       "title": "CBK Tightens AI Rules For Payment Providers Over Identity Fraud",
       "summary": "Kenya’s Central Bank has tightened requirements for the use of artificial intelligence in customer and merchant onboarding, directing payment service...\nSource",
@@ -11988,104 +12002,6 @@
           "name": "AllAfrica · Angola",
           "tier": 2,
           "url": "https://allafrica.com/stories/202612220008.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "4fc961df35",
-      "title": "Libye : Khalifa Haftar passe le relais à son fils [Africanews Today]",
-      "summary": "Cette semaine dans Africanews Today, en Libye, Saddam Haftar succède à son père à la tête de l’armée de l’Est. En RDC, l’OMS appelle les groupes armés à un cessez-le-feu pour faciliter la lutte contre Ebola.",
-      "country": "COD",
-      "category": "SANTE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [
-        "HEALTH"
-      ],
-      "lang": "fr",
-      "published": "2026-12-21T19:42:04+00:00",
-      "lead_source": {
-        "id": "afnews-fr",
-        "name": "Africanews FR",
-        "tier": 2,
-        "url": "http://fr.africanews.com/2026/12/21/libye-khalifa-haftar-passe-le-relais-a-son-fils-africanews-today/"
-      },
-      "confirming_sources": [
-        {
-          "id": "afnews-fr",
-          "name": "Africanews FR",
-          "tier": 2,
-          "url": "http://fr.africanews.com/2026/12/21/libye-khalifa-haftar-passe-le-relais-a-son-fils-africanews-today/"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "773ffd5696",
-      "title": "Mali : 22 associations et ONG locales interdites par les autorités",
-      "summary": "🇲🇱 Au Mali, 22 associations, la plupart critiques du pouvoir, perdent leur autorisation d’exercer. Les autorités militaires invoquent des infractions à la réglementation. Après les partis politiques et plusieurs médias, la société civile est à son tour visée.",
-      "country": "MLI",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "fr",
-      "published": "2026-12-21T17:50:24+00:00",
-      "lead_source": {
-        "id": "f24-afr",
-        "name": "France 24 Afrique",
-        "tier": 1,
-        "url": "https://www.france24.com/fr/vid%C3%A9o/20261221-mali-22-associations-et-ong-locales-interdites-par-les-autorit%C3%A9s"
-      },
-      "confirming_sources": [
-        {
-          "id": "f24-afr",
-          "name": "France 24 Afrique",
-          "tier": 1,
-          "url": "https://www.france24.com/fr/vid%C3%A9o/20261221-mali-22-associations-et-ong-locales-interdites-par-les-autorit%C3%A9s"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "2710325e99",
-      "title": "Au Maroc, la crise de la tomate révèle les failles du modèle exportateur",
-      "summary": "Chute des rendements, flambée des coûts de production : la filière marocaine de la tomate traverse une crise qui soulève des interrogations quant à la pérennité de son modèle économique. Entre préservation des recettes d’exportation et sécurité alimentaire, l’équilibre est difficile à trouver.",
-      "country": "MAR",
-      "category": "ECONOMIE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "fr",
-      "published": "2026-12-21T17:01:06+00:00",
-      "lead_source": {
-        "id": "ja",
-        "name": "Jeune Afrique",
-        "tier": 2,
-        "url": "https://www.jeuneafrique.com/1870270/economie-entreprises/au-maroc-la-crise-de-la-tomate-revele-les-failles-du-modele-exportateur/"
-      },
-      "confirming_sources": [
-        {
-          "id": "ja",
-          "name": "Jeune Afrique",
-          "tier": 2,
-          "url": "https://www.jeuneafrique.com/1870270/economie-entreprises/au-maroc-la-crise-de-la-tomate-revele-les-failles-du-modele-exportateur/"
         }
       ],
       "confirmation_count": 1
@@ -12184,38 +12100,6 @@
           "name": "BBC Africa",
           "tier": 1,
           "url": "https://www.bbc.co.uk/sport/football/videos/cmgeedvy0jvlo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "9e2a43e685",
-      "title": "Bola Tinubu, Atiku Abubakar, Peter Obi : au Nigeria, une bataille à trois qui avantage le président sortant",
-      "summary": "Les Nigérians subissent de plein fouet la flambée des prix et la montée de l’insécurité. Pourtant, à l’approche du scrutin du 16 janvier, Bola Tinubu reste le favori : comme en 2023, ses deux principaux adversaires, Atiku Abubakar et Peter Obi, se disputent les voix de ceux qui veulent son départ.",
-      "country": "NGA",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "fr",
-      "published": "2026-12-21T12:29:48+00:00",
-      "lead_source": {
-        "id": "ja",
-        "name": "Jeune Afrique",
-        "tier": 2,
-        "url": "https://www.jeuneafrique.com/1871387/politique/bola-tinubu-atiku-abubakar-peter-obi-au-nigeria-une-bataille-a-trois-qui-avantage-le-president-sortant/"
-      },
-      "confirming_sources": [
-        {
-          "id": "ja",
-          "name": "Jeune Afrique",
-          "tier": 2,
-          "url": "https://www.jeuneafrique.com/1871387/politique/bola-tinubu-atiku-abubakar-peter-obi-au-nigeria-une-bataille-a-trois-qui-avantage-le-president-sortant/"
         }
       ],
       "confirmation_count": 1
@@ -13656,6 +13540,38 @@
       "confirmation_count": 1
     },
     {
+      "id": "28307cd62c",
+      "title": "No, Image Does Not Show Kenyan MP Ndindi Nyoro's 1992 Class One Report Card",
+      "summary": "[Africa Check] IN SHORT: An image circulating on Facebook claims to show Kenyan MP Ndindi Nyoro's 1992 primary school report card. But the marks do not add up, and it is most likely AI-generated.",
+      "country": "KEN",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-17T10:02:04+00:00",
+      "lead_source": {
+        "id": "aa-ken",
+        "name": "AllAfrica · Kenya",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612170245.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-ken",
+          "name": "AllAfrica · Kenya",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612170245.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
       "id": "aa0165a250",
       "title": "Namibia, Angola Push to Advance Energy Projects",
       "summary": "[New Era] Namibia and Angola are stepping up efforts to advance two major cross-border energy projects aimed at strengthening regional energy security, improving electricity connectivity and supporting economic development.",
@@ -13815,38 +13731,6 @@
           "name": "AllAfrica · Angola",
           "tier": 2,
           "url": "https://allafrica.com/stories/202612160441.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "a4abcb36b3",
-      "title": "President Ruto Returns From G20 Summit to Resume Mount Kenya Tour",
-      "summary": "[Capital FM] Nairobi -- President William Ruto is expected back in the country following the conclusion of the two-day G20 Leaders' Summit in Miami, United States, before resuming his 10-day development tour of the Mount Kenya region on Wednesday.",
-      "country": "KEN",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-16T09:15:17+00:00",
-      "lead_source": {
-        "id": "aa-ken",
-        "name": "AllAfrica · Kenya",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612160213.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-ken",
-          "name": "AllAfrica · Kenya",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612160213.html"
         }
       ],
       "confirmation_count": 1
