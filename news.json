@@ -1,20 +1,21 @@
 {
-  "generated_at": "2026-12-27T00:42:46.385568+00:00",
+  "generated_at": "2026-12-27T07:09:37.140766+00:00",
   "stats": {
-    "total_signals": 454,
-    "verified_signals": 17,
+    "total_signals": 451,
+    "verified_signals": 13,
     "countries_covered": 30,
     "sources_active": 32,
     "per_country": {
-      "COD": 28,
+      "CMR": 3,
+      "NGA": 48,
+      "COD": 27,
       "MOZ": 43,
-      "TCD": 5,
-      "NGA": 50,
-      "MAR": 28,
-      "ETH": 12,
+      "TCD": 6,
+      "MAR": 29,
+      "ETH": 13,
       "ZAF": 67,
       "BFA": 9,
-      "SEN": 34,
+      "SEN": 29,
       "UGA": 34,
       "TZA": 30,
       "KEN": 48,
@@ -32,7 +33,6 @@
       "MRT": 1,
       "NAM": 1,
       "MWI": 1,
-      "CMR": 1,
       "ZMB": 2,
       "MUS": 1,
       "BEN": 1
@@ -233,6 +233,102 @@
     }
   ],
   "signals": [
+    {
+      "id": "b8daabf983",
+      "title": "People killed in crush at Cameroon stadium before Tiakola concert",
+      "summary": "A number of people died during a crowd surge before a stadium concert in Yaoundé, officials say.",
+      "country": "CMR",
+      "category": "AUTRE",
+      "severity": 4,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-27T05:20:03+00:00",
+      "lead_source": {
+        "id": "bbc-afr",
+        "name": "BBC Africa",
+        "tier": 1,
+        "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss"
+      },
+      "confirming_sources": [
+        {
+          "id": "bbc-afr",
+          "name": "BBC Africa",
+          "tier": 1,
+          "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "cb58920120",
+      "title": "Dans le centre du Nigeria, le pari d'une école pour rapprocher chrétiens et musulmans",
+      "summary": "Au Nigeria, les fêtes de Noël se déroulent sous surveillance renforcée, notamment dans l'État du Plateau, où des attaques ont fait au moins 80 morts début décembre, selon Amnesty International. Dans cette région, certains tentent de renouer les liens entre chrétiens et musulmans. Parmi eux, Fred Williams, pasteur et vidéaste, qui, avec les habitants d'un village peul musulman, porte un projet d'école destinée aux enfants de plusieurs communautés.",
+      "country": "NGA",
+      "category": "POLITIQUE",
+      "severity": 4,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2026-12-27T03:18:37+00:00",
+      "lead_source": {
+        "id": "rfi-afr",
+        "name": "RFI Afrique",
+        "tier": 1,
+        "url": "https://www.rfi.fr/fr/afrique/20261227-dans-le-centre-du-nigeria-le-pari-d-une-%C3%A9cole-pour-rapprocher-chr%C3%A9tiens-et-musulmans"
+      },
+      "confirming_sources": [
+        {
+          "id": "rfi-afr",
+          "name": "RFI Afrique",
+          "tier": 1,
+          "url": "https://www.rfi.fr/fr/afrique/20261227-dans-le-centre-du-nigeria-le-pari-d-une-%C3%A9cole-pour-rapprocher-chr%C3%A9tiens-et-musulmans"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "6dcfccf1dd",
+      "title": "Cameroun: plusieurs morts dans un mouvement de foule avant un concert du rappeur français Tiakola",
+      "summary": "Au Cameroun, le concert du rappeur français Tiakola organisé samedi 26 décembre à Yaoundé a pris une tournure tragique. Une bousculade au stade militaire a fait au moins huit morts et plusieurs blessés, selon une source du ministère de la Défense. Aucun bilan officiel n'a pour l'heure été communiqué.",
+      "country": "CMR",
+      "category": "AUTRE",
+      "severity": 4,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2026-12-27T03:08:03+00:00",
+      "lead_source": {
+        "id": "rfi-afr",
+        "name": "RFI Afrique",
+        "tier": 1,
+        "url": "https://www.rfi.fr/fr/musique/20261227-cameroun-plusieurs-morts-dans-un-mouvement-de-foule-avant-un-concert-du-rappeur-fran%C3%A7ais-tiakola"
+      },
+      "confirming_sources": [
+        {
+          "id": "rfi-afr",
+          "name": "RFI Afrique",
+          "tier": 1,
+          "url": "https://www.rfi.fr/fr/musique/20261227-cameroun-plusieurs-morts-dans-un-mouvement-de-foule-avant-un-concert-du-rappeur-fran%C3%A7ais-tiakola"
+        }
+      ],
+      "confirmation_count": 1
+    },
     {
       "id": "6e1590afb2",
       "title": "RDC: à Kinshasa, la solidarité s'organise entre habitants après les inondations meurtrières",
@@ -475,38 +571,6 @@
           "name": "France 24 Afrique",
           "tier": 1,
           "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-tchad-d%C3%A9by-promet-de-poursuivre-les-op%C3%A9rations-contre-boko-haram"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "53246b507e",
-      "title": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
-      "summary": "A crowd surged through a gate at an event in Bauchi state, a day after 19 people are killed in a crush in Calabar.",
-      "country": "NGA",
-      "category": "AUTRE",
-      "severity": 4,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-26T15:43:43+00:00",
-      "lead_source": {
-        "id": "aljazeera",
-        "name": "Al Jazeera",
-        "tier": 1,
-        "url": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss"
-      },
-      "confirming_sources": [
-        {
-          "id": "aljazeera",
-          "name": "Al Jazeera",
-          "tier": 1,
-          "url": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss"
         }
       ],
       "confirmation_count": 1
@@ -781,38 +845,6 @@
         }
       ],
       "confirmation_count": 2
-    },
-    {
-      "id": "0431931ef9",
-      "title": "Inondations meurtrières à Kinshasa: «La RDC est aussi un pays victime du changement climatique»",
-      "summary": "Kinshasa est endeuillée en ces fêtes de fin d'année. Au moins 115 personnes sont mortes dans les inondations provoquées par les pluies diluviennes des derniers jours, et 12 personnes sont toujours portées disparues. En cause : les infrastructures de la capitale congolaise – en proie à une explosion démographique – jugées largement insuffisantes. Mais il faut aussi relever la responsabilité des pays pollueurs que Greenpeace Afrique tient pour responsables de l'aggravation…",
-      "country": "COD",
-      "category": "CLIMAT",
-      "severity": 4,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "fr",
-      "published": "2026-12-25T16:01:27+00:00",
-      "lead_source": {
-        "id": "rfi-afr",
-        "name": "RFI Afrique",
-        "tier": 1,
-        "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-afrique-midi/20261225-inondations-meurtri%C3%A8res-%C3%A0-kinshasa-la-rdc-est-aussi-un-pays-victime-du-changement-climatique"
-      },
-      "confirming_sources": [
-        {
-          "id": "rfi-afr",
-          "name": "RFI Afrique",
-          "tier": 1,
-          "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-afrique-midi/20261225-inondations-meurtri%C3%A8res-%C3%A0-kinshasa-la-rdc-est-aussi-un-pays-victime-du-changement-climatique"
-        }
-      ],
-      "confirmation_count": 1
     },
     {
       "id": "59b89c182f",
@@ -1924,40 +1956,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "d9eafc9f74",
-      "title": "Anthrax-Infected Hippo Meat Kills 5, Infects Dozens",
-      "summary": "[DW] At least five people have been killed and 23 hospitalized after eating contaminated meat from the carcass of a hippo found dead on a river bank. Officials in Kenya say the animal was infected with anthrax bacteria.",
-      "country": "KEN",
-      "category": "AUTRE",
-      "severity": 4,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [
-        "HEALTH"
-      ],
-      "lang": "en",
-      "published": "2026-12-17T06:06:12+00:00",
-      "lead_source": {
-        "id": "aa-ken",
-        "name": "AllAfrica · Kenya",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612170138.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-ken",
-          "name": "AllAfrica · Kenya",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612170138.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "004ee64074",
       "title": "Senegal Youth Olympics Workers Issue Deadline Over Unpaid Salaries",
       "summary": "[RFI] Hundreds of Senegal Youth Olympic Games workers were on Wednesday still waiting for their November salaries, after giving the organisers of Africa's first Olympic event 48 hours to pay them.",
@@ -2116,44 +2114,6 @@
         }
       ],
       "confirmation_count": 1
-    },
-    {
-      "id": "cd8607802d",
-      "title": "Senegal Reclaim Africa Cup of Nations Title After 11-Month Legal Fight",
-      "summary": "[RFI] Judges at the Court of Arbitration for Sport (CAS) on Tuesday declared Senegal winners of the 2025 Africa Cup of Nations.",
-      "country": "SEN",
-      "category": "AUTRE",
-      "severity": 4,
-      "credibility": 4,
-      "verified": true,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "fr",
-      "published": "2026-11-25T04:52:14+00:00",
-      "lead_source": {
-        "id": "aa-sen",
-        "name": "AllAfrica · Sénégal",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202611250054.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-sen",
-          "name": "AllAfrica · Sénégal",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202611250054.html"
-        },
-        {
-          "id": "aa-mar",
-          "name": "AllAfrica · Maroc",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202611250054.html"
-        }
-      ],
-      "confirmation_count": 2
     },
     {
       "id": "63ed0d18d0",
@@ -3033,6 +2993,40 @@
       "confirmation_count": 1
     },
     {
+      "id": "bb052821f0",
+      "title": "Anthrax Outbreak - Five Die, Over 150 Develop Symptoms After Eating Hippo Meat in Kenya",
+      "summary": "[Premium Times] Local authorities said more than 150 people had developed symptoms, while another 1,456 people were considered at risk of infection",
+      "country": "KEN",
+      "category": "SANTE",
+      "severity": 3,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [
+        "HEALTH"
+      ],
+      "lang": "en",
+      "published": "2026-12-17T07:21:52+00:00",
+      "lead_source": {
+        "id": "aa-ken",
+        "name": "AllAfrica · Kenya",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612170158.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-ken",
+          "name": "AllAfrica · Kenya",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612170158.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
       "id": "9280231800",
       "title": "Kenya Detects 2.7 Billion Cyber Threats As System Attacks Expose Enterprise Security Gaps",
       "summary": "Kenyan organisations faced more than 2.69 billion detected cyber threat events between July and September 2026, a 14.45 per cent...\nSource",
@@ -3062,6 +3056,38 @@
           "name": "CIO Africa",
           "tier": 2,
           "url": "https://cioafrica.co/kenya-detects-2-7-billion-cyber-threats-as-system-attacks-expose-enterprise-security-gaps/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "e8951fa598",
+      "title": "Expulsés du Niger, leur pays natal, des nomades arabes Mahamid témoignent: «Rien n'a été épargné»",
+      "summary": "Au Niger, les autorités ont donné aux membres de la communauté Mahamid jusqu'au 31 décembre pour quitter le pays. Cet ultimatum, lancé il y a trois mois, a été dénoncé par plusieurs organisations de défense des droits humains, dont Human Rights Watch et l'Observatoire Kisal. Près de 14 000 personnes ont déjà fui vers le Tchad et le nord du Nigeria. Face à cet afflux, les autorités nigérianes ont annoncé cette semaine la fermeture d'une partie de leur frontière avec le…",
+      "country": "TCD",
+      "category": "AUTRE",
+      "severity": 2,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "fr",
+      "published": "2026-12-27T05:33:11+00:00",
+      "lead_source": {
+        "id": "rfi-afr",
+        "name": "RFI Afrique",
+        "tier": 1,
+        "url": "https://www.rfi.fr/fr/afrique/20261227-expuls%C3%A9s-du-niger-leur-pays-natal-des-nomades-arabes-mahamid-t%C3%A9moignent-rien-n-a-%C3%A9t%C3%A9-%C3%A9pargn%C3%A9"
+      },
+      "confirming_sources": [
+        {
+          "id": "rfi-afr",
+          "name": "RFI Afrique",
+          "tier": 1,
+          "url": "https://www.rfi.fr/fr/afrique/20261227-expuls%C3%A9s-du-niger-leur-pays-natal-des-nomades-arabes-mahamid-t%C3%A9moignent-rien-n-a-%C3%A9t%C3%A9-%C3%A9pargn%C3%A9"
         }
       ],
       "confirmation_count": 1
@@ -4100,38 +4126,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "2d5e255f9e",
-      "title": "IMF Warns Kenya Over Rising Debt and Calls for Tougher Fiscal Reforms",
-      "summary": "[Capital FM] Nairobi -- The International Monetary Fund (IMF) has urged Kenya to reduce its fiscal deficits and strengthen governance, warning that rising public debt and debt service costs are limiting resources available for development and social spending.",
-      "country": "KEN",
-      "category": "ECONOMIE",
-      "severity": 2,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-21T04:51:33+00:00",
-      "lead_source": {
-        "id": "aa-ken",
-        "name": "AllAfrica · Kenya",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612210081.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-ken",
-          "name": "AllAfrica · Kenya",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612210081.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "24abde9449",
       "title": "Internet Shutdowns Threaten Africa's Digital Economy, Pin Warns",
       "summary": "[Capital FM] Nairobi -- Paradigm Initiative (PIN) has warned that internet shutdowns, weak enforcement of data protection laws and restrictions on online expression could slow the growth of Africa's digital economy.",
@@ -4902,118 +4896,100 @@
       "confirmation_count": 2
     },
     {
-      "id": "00e353c344",
-      "title": "Why CAS Rejected Morocco's Case, Restored Senegal's Victory",
-      "summary": "[Premium Times] CAS ruled that the referee's decision to restart the AFCON final after Senegal's players briefly walked off was covered by the field-of-play doctrine and could not be overturned, reinstating Senegal's 1-0 victory.",
-      "country": "SEN",
+      "id": "fc3e1f73ad",
+      "title": "RDC: les enquêteurs sur les accusations de détentions arbitraires et de tortures refoulés",
+      "summary": "En République démocratique du Congo (RDC), l'armée refuse à la Commission nationale des droits de l'homme (CNDH) l'accès à ses « cachots clandestins ». Après la diffusion de vidéos montrant des détenus témoignant de leurs conditions de détention, parfois depuis plusieurs années sans accès à un juge, à un médecin ou à un avocat, le président Félix Tshisekedi a ordonné une enquête indépendante, confiée à la CNDH. Mais samedi 26 décembre, à Kinshasa, la Garde républicaine a…",
+      "country": "COD",
       "category": "AUTRE",
-      "severity": 2,
-      "credibility": 4,
-      "verified": true,
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
       "theme": null,
       "legal_status": null,
       "regulatory": false,
       "fdi": false,
       "sectors": [],
       "lang": "fr",
-      "published": "2026-11-25T05:52:41+00:00",
+      "published": "2026-12-27T03:32:18+00:00",
       "lead_source": {
-        "id": "aa-sen",
-        "name": "AllAfrica · Sénégal",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202611250166.html"
+        "id": "rfi-afr",
+        "name": "RFI Afrique",
+        "tier": 1,
+        "url": "https://www.rfi.fr/fr/afrique/20261227-rdc-les-enqu%C3%AAteurs-sur-les-accusations-de-d%C3%A9tentions-arbitraires-et-de-tortures-refoul%C3%A9s"
       },
       "confirming_sources": [
         {
-          "id": "aa-sen",
-          "name": "AllAfrica · Sénégal",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202611250166.html"
-        },
-        {
-          "id": "aa-mar",
-          "name": "AllAfrica · Maroc",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202611250166.html"
+          "id": "rfi-afr",
+          "name": "RFI Afrique",
+          "tier": 1,
+          "url": "https://www.rfi.fr/fr/afrique/20261227-rdc-les-enqu%C3%AAteurs-sur-les-accusations-de-d%C3%A9tentions-arbitraires-et-de-tortures-refoul%C3%A9s"
         }
       ],
-      "confirmation_count": 2
+      "confirmation_count": 1
     },
     {
-      "id": "574d57a2cd",
-      "title": "Morocco Threatens Fresh Action Over AFCON Title Loss",
-      "summary": "[Premium Times] While the Royal Moroccan Football Federation questions the integrity of the arbitration process, CAF says they will take all the necessary measures to implement the arbitration",
-      "country": "SEN",
-      "category": "AUTRE",
-      "severity": 2,
-      "credibility": 4,
-      "verified": true,
+      "id": "56cbb55b1e",
+      "title": "Sahara occidental: quelles conséquences économiques après le retrait de la Mission onusienne?",
+      "summary": "Après 35 ans de présence au Sahara occidental, la Mission des Nations unies pour l'organisation d'un référendum au Sahara occidental (Minurso) s'apprête à quitter le territoire. Ses personnels ont entamé leur retrait, qui devrait s'achever d'ici au 31 janvier. Alors que le Front Polisario a décrété une mobilisation générale et que le Maroc aurait renforcé son dispositif sécuritaire, quelles conséquences ce départ pourrait-il avoir sur le climat des affaires dans ce…",
+      "country": "MAR",
+      "category": "ECONOMIE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
       "theme": null,
       "legal_status": null,
-      "regulatory": false,
+      "regulatory": true,
       "fdi": false,
       "sectors": [],
       "lang": "fr",
-      "published": "2026-11-25T05:45:09+00:00",
+      "published": "2026-12-27T03:15:58+00:00",
       "lead_source": {
-        "id": "aa-sen",
-        "name": "AllAfrica · Sénégal",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202611250144.html"
+        "id": "rfi-afr",
+        "name": "RFI Afrique",
+        "tier": 1,
+        "url": "https://www.rfi.fr/fr/afrique/20261227-sahara-occidental-quelles-cons%C3%A9quences-%C3%A9conomiques-apr%C3%A8s-le-retrait-de-la-mission-onusienne"
       },
       "confirming_sources": [
         {
-          "id": "aa-sen",
-          "name": "AllAfrica · Sénégal",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202611250144.html"
-        },
-        {
-          "id": "aa-mar",
-          "name": "AllAfrica · Maroc",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202611250144.html"
+          "id": "rfi-afr",
+          "name": "RFI Afrique",
+          "tier": 1,
+          "url": "https://www.rfi.fr/fr/afrique/20261227-sahara-occidental-quelles-cons%C3%A9quences-%C3%A9conomiques-apr%C3%A8s-le-retrait-de-la-mission-onusienne"
         }
       ],
-      "confirmation_count": 2
+      "confirmation_count": 1
     },
     {
-      "id": "28ce6a44e3",
-      "title": "Senegal Reinstated Champions As CAS Overturns Afcon 2025 Decision",
-      "summary": "[This Day] The Teranga Lions of Senegal have reclaimed the 2025 Africa Cup of Nations (AFCON) title they won on the pitch but lost to Morocco in the boardroom.",
-      "country": "SEN",
+      "id": "214f7cd347",
+      "title": "Could Sudan’s eastern front trigger a wider regional conflict?",
+      "summary": "Border clashes raise fears that Sudan’s war could draw Ethiopia and other regional powers into a wider confrontation.",
+      "country": "ETH",
       "category": "AUTRE",
-      "severity": 2,
-      "credibility": 4,
-      "verified": true,
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
       "theme": null,
       "legal_status": null,
       "regulatory": false,
       "fdi": false,
       "sectors": [],
-      "lang": "fr",
-      "published": "2026-11-25T05:06:47+00:00",
+      "lang": "en",
+      "published": "2026-12-27T02:30:37+00:00",
       "lead_source": {
-        "id": "aa-sen",
-        "name": "AllAfrica · Sénégal",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202611250080.html"
+        "id": "aljazeera",
+        "name": "Al Jazeera",
+        "tier": 1,
+        "url": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss"
       },
       "confirming_sources": [
         {
-          "id": "aa-sen",
-          "name": "AllAfrica · Sénégal",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202611250080.html"
-        },
-        {
-          "id": "aa-mar",
-          "name": "AllAfrica · Maroc",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202611250080.html"
+          "id": "aljazeera",
+          "name": "Al Jazeera",
+          "tier": 1,
+          "url": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss"
         }
       ],
-      "confirmation_count": 2
+      "confirmation_count": 1
     },
     {
       "id": "1ebf1b0ef9",
@@ -6275,38 +6251,6 @@
           "name": "Jeune Afrique",
           "tier": 2,
           "url": "https://www.jeuneafrique.com/1873456/societe/kidal-khartoum-uvira-lannee-2026-de-jeune-afrique-en-reportages/"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "b306bbad90",
-      "title": "RDC: le président ordonne une enquête sur des accusations de détentions arbitraires et de tortures",
-      "summary": "En République démocratique du Congo (RDC), le président Félix Tshisekedi ordonne une enquête qu’il veut « totalement indépendante » sur les accusations de détentions secrètes, d’enlèvements et de tortures au Palais de marbre, à Kinshasa. Le chef de l’État a confié l’enquête à la Commission nationale des droits de l’homme (CNDH). Une décision qui intervient après la diffusion de vidéos devenues virales dans lesquelles on voit et entend des personnes détenues dans cette…",
-      "country": "COD",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "fr",
-      "published": "2026-12-25T09:45:33+00:00",
-      "lead_source": {
-        "id": "rfi-afr",
-        "name": "RFI Afrique",
-        "tier": 1,
-        "url": "https://www.rfi.fr/fr/afrique/20261225-rdc-le-pr%C3%A9sident-ordonne-une-enqu%C3%AAte-sur-des-accusations-de-d%C3%A9tentions-arbitraires-et-de-tortures"
-      },
-      "confirming_sources": [
-        {
-          "id": "rfi-afr",
-          "name": "RFI Afrique",
-          "tier": 1,
-          "url": "https://www.rfi.fr/fr/afrique/20261225-rdc-le-pr%C3%A9sident-ordonne-une-enqu%C3%AAte-sur-des-accusations-de-d%C3%A9tentions-arbitraires-et-de-tortures"
         }
       ],
       "confirmation_count": 1
@@ -7678,107 +7622,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "af86f7efcd",
-      "title": "Kayunga Hospital Decries Eight-Hour Power Blackouts, Lack of Ct Scan and Staff Shortages",
-      "summary": "[Nile Post] Kayunga Regional Referral Hospital has raised concerns over persistent electricity blackouts, inadequate staffing and a shortage of specialised medical equipment, warning that the challenges are undermining its capacity to deliver essential healthcare services.",
-      "country": "UGA",
-      "category": "INFRASTRUCTURE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [
-        "HEALTH",
-        "ENERGY"
-      ],
-      "lang": "en",
-      "published": "2026-12-24T13:00:14+00:00",
-      "lead_source": {
-        "id": "aa-uga",
-        "name": "AllAfrica · Ouganda",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612240462.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-uga",
-          "name": "AllAfrica · Ouganda",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612240462.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "2577390d5c",
-      "title": "Shs100m Raised At Paidha Business Symposium As Leaders Urge Youth to Embrace Skilling",
-      "summary": "[Nile Post] More than Shs100 million has been raised through cash contributions, pledges and in-kind support at the 2026 Hidden Treasure Business Symposium in Paidha, Zombo District, as business, religious and political leaders called on young people and women to embrace practical skills and entrepreneurship as pathways to wealth creation.",
-      "country": "UGA",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-24T13:00:06+00:00",
-      "lead_source": {
-        "id": "aa-uga",
-        "name": "AllAfrica · Ouganda",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612240461.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-uga",
-          "name": "AllAfrica · Ouganda",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612240461.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "38d9e7b77f",
-      "title": "FMD Quarantine Leaves Ntungamo Sub-County With Shs4m in Livestock Revenue Against Shs70m Target",
-      "summary": "[Nile Post] Foot and Mouth Disease (FMD) restrictions have severely affected livestock-related revenue collection in Ntungamo District, with Ngoma Sub-county collecting just Shs4 million against a Shs70 million target following nearly ten months of livestock market closures and movement restrictions.",
-      "country": "UGA",
-      "category": "ECONOMIE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [
-        "AGRICULTURE"
-      ],
-      "lang": "en",
-      "published": "2026-12-24T13:00:01+00:00",
-      "lead_source": {
-        "id": "aa-uga",
-        "name": "AllAfrica · Ouganda",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612240460.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-uga",
-          "name": "AllAfrica · Ouganda",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612240460.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "295998808f",
       "title": "Sonko dismisses anti-corruption investigation as 'diversionary tactic'",
       "summary": "Senegalese opposition leader Ousmane Sonko took to social media on Thursday to address news of an investigation into attempts to bribe him during his tenure as prime minister.",
@@ -7806,6 +7649,38 @@
           "name": "Africanews",
           "tier": 2,
           "url": "http://www.africanews.com/2026/12/24/sonko-dismisses-anti-corruption-investigation-as-diversionary-tactic/"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "fe14d2eddc",
+      "title": "Chief Judge Prohibits Unauthorised Bank Account Orders",
+      "summary": "[Premium Times] The circular prohibits magistrates, upper area court judges and area court judges from entertaining suits, complaints, motions and other applications involving commercial banks, microfinance banks and other financial institutions where the subject matter or relief sought falls outside their jurisdiction",
+      "country": "NGA",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-24T12:33:38+00:00",
+      "lead_source": {
+        "id": "aa-nga",
+        "name": "AllAfrica · Nigeria",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612240419.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-nga",
+          "name": "AllAfrica · Nigeria",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612240419.html"
         }
       ],
       "confirmation_count": 1
@@ -9265,38 +9140,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "dbaedd0e3c",
-      "title": "265,077 PVCs Await Collection in Kaduna Ahead of 2027 Elections - INEC",
-      "summary": "[Leadership] The Independent National Electoral Commission (INEC) in Kaduna State has disclosed that 265,077 newly printed Permanent Voter Cards (PVCs) remain uncollected by their owners ahead of the 2027 general elections.",
-      "country": "NGA",
-      "category": "POLITIQUE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": "ADOPTE",
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-24T07:01:00+00:00",
-      "lead_source": {
-        "id": "aa-nga",
-        "name": "AllAfrica · Nigeria",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612240132.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-nga",
-          "name": "AllAfrica · Nigeria",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612240132.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "d623a56749",
       "title": "Ghana: 10 things about Nii Lante Vanderpuye, the man steering the NDC beyond Mahama",
       "summary": "From sports journalism to electoral violence and a $1.7bn gold dispute, Ghana’s new ruling party chairman must now prepare the ruling party for life after President John Mahama.",
@@ -10686,6 +10529,107 @@
           "name": "AllAfrica · Tanzanie",
           "tier": 2,
           "url": "https://allafrica.com/stories/202612230270.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "619ec8f4a6",
+      "title": "Captain Morgan Wraps Up Year With Festive Vibez Nzuri Edition",
+      "summary": "[Nile Post] Gazebo Grill in Najjera was transformed into a hub of music, games and entertainment over the weekend as Captain Morgan brought the year to a lively close with the December edition of Vibez Nzuri.",
+      "country": "UGA",
+      "category": "ECONOMIE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [
+        "ENERGY"
+      ],
+      "lang": "en",
+      "published": "2026-12-23T10:22:32+00:00",
+      "lead_source": {
+        "id": "aa-uga",
+        "name": "AllAfrica · Ouganda",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612230255.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-uga",
+          "name": "AllAfrica · Ouganda",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612230255.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "2c60a97e9b",
+      "title": "Insurance Is a Promise. Trust Is How We Keep It",
+      "summary": "[Nile Post] When you buy insurance, what are you really paying for? For many people, the answer becomes clear when something goes wrong. A car is damaged, a business suffers a loss or an unexpected event threatens years of hard work. At that moment, the question is no longer simply what the policy costs, it is whether the protection they chose will deliver when they need it most.",
+      "country": "UGA",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [
+        "AUTO",
+        "CONSTRUCTION"
+      ],
+      "lang": "en",
+      "published": "2026-12-23T10:22:09+00:00",
+      "lead_source": {
+        "id": "aa-uga",
+        "name": "AllAfrica · Ouganda",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612230254.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-uga",
+          "name": "AllAfrica · Ouganda",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612230254.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "1a2bcce76e",
+      "title": "Uganda's Denise Ayebare Elected Commonwealth Youth Council Regional Representative for Africa",
+      "summary": "[Nile Post] A Ugandan youth leader has been elected Regional Representative for Africa on the Commonwealth Youth Council, securing a decisive victory in an election that attracted six candidates from across the Commonwealth's 56 member countries.",
+      "country": "UGA",
+      "category": "POLITIQUE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-23T10:21:30+00:00",
+      "lead_source": {
+        "id": "aa-uga",
+        "name": "AllAfrica · Ouganda",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612230251.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-uga",
+          "name": "AllAfrica · Ouganda",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612230251.html"
         }
       ],
       "confirmation_count": 1
@@ -13395,6 +13339,38 @@
       "confirmation_count": 1
     },
     {
+      "id": "28307cd62c",
+      "title": "No, Image Does Not Show Kenyan MP Ndindi Nyoro's 1992 Class One Report Card",
+      "summary": "[Africa Check] IN SHORT: An image circulating on Facebook claims to show Kenyan MP Ndindi Nyoro's 1992 primary school report card. But the marks do not add up, and it is most likely AI-generated.",
+      "country": "KEN",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-17T10:02:04+00:00",
+      "lead_source": {
+        "id": "aa-ken",
+        "name": "AllAfrica · Kenya",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612170245.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-ken",
+          "name": "AllAfrica · Kenya",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612170245.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
       "id": "aa0165a250",
       "title": "Namibia, Angola Push to Advance Energy Projects",
       "summary": "[New Era] Namibia and Angola are stepping up efforts to advance two major cross-border energy projects aimed at strengthening regional energy security, improving electricity connectivity and supporting economic development.",
@@ -13525,38 +13501,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "a8e27adda7",
-      "title": "U.S. Woman Appeals to Kenya Over Hundreds of Thousands of Dollars Lost in Alleged Online Scam",
-      "summary": "[Capital FM] Kisii -- A 55-year-old American woman has appealed to the Kenyan government to help recover hundreds of thousands of dollars she claims to have lost in an online fraud scheme allegedly involving several Kenyan nationals.",
-      "country": "KEN",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-16T14:54:17+00:00",
-      "lead_source": {
-        "id": "aa-ken",
-        "name": "AllAfrica · Kenya",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202612160559.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-ken",
-          "name": "AllAfrica · Kenya",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202612160559.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "834c76dec3",
       "title": "Angola Approves Qatarenergy's Acquisition of Stake in Oil Block",
       "summary": "[Daba Finance] Angola has approved QatarEnergy's acquisition of a 27.5% stake in offshore oil exploration Block 28 from Azule Energy, expanding the Qatari state-owned company's presence in Africa's oil industry. The approval was confirmed in an executive decree published in Angola's official gazette on December 14, 2026. Block 28 is located in the Namibe Basin off Angola's coast, in waters ranging from 1,000 to 2,500 metres deep. The transaction adds another exploration…",
@@ -13586,6 +13530,38 @@
           "name": "AllAfrica · Angola",
           "tier": 2,
           "url": "https://allafrica.com/stories/202612160441.html"
+        }
+      ],
+      "confirmation_count": 1
+    },
+    {
+      "id": "a4abcb36b3",
+      "title": "President Ruto Returns From G20 Summit to Resume Mount Kenya Tour",
+      "summary": "[Capital FM] Nairobi -- President William Ruto is expected back in the country following the conclusion of the two-day G20 Leaders' Summit in Miami, United States, before resuming his 10-day development tour of the Mount Kenya region on Wednesday.",
+      "country": "KEN",
+      "category": "AUTRE",
+      "severity": 1,
+      "credibility": 2,
+      "verified": false,
+      "theme": null,
+      "legal_status": null,
+      "regulatory": false,
+      "fdi": false,
+      "sectors": [],
+      "lang": "en",
+      "published": "2026-12-16T09:15:17+00:00",
+      "lead_source": {
+        "id": "aa-ken",
+        "name": "AllAfrica · Kenya",
+        "tier": 2,
+        "url": "https://allafrica.com/stories/202612160213.html"
+      },
+      "confirming_sources": [
+        {
+          "id": "aa-ken",
+          "name": "AllAfrica · Kenya",
+          "tier": 2,
+          "url": "https://allafrica.com/stories/202612160213.html"
         }
       ],
       "confirmation_count": 1
@@ -13847,38 +13823,6 @@
       "confirmation_count": 1
     },
     {
-      "id": "72800be9a8",
-      "title": "In pictures: Lagos holds pet carnival in bid for Guinness World Record",
-      "summary": "Organisers attempted to break the record for the largest gathering of pets in Africa.",
-      "country": "NGA",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "en",
-      "published": "2026-12-14T14:56:59+00:00",
-      "lead_source": {
-        "id": "bbc-afr",
-        "name": "BBC Africa",
-        "tier": 1,
-        "url": "https://www.bbc.co.uk/news/articles/cqlykmdj3w28o?at_medium=RSS&at_campaign=rss"
-      },
-      "confirming_sources": [
-        {
-          "id": "bbc-afr",
-          "name": "BBC Africa",
-          "tier": 1,
-          "url": "https://www.bbc.co.uk/news/articles/cqlykmdj3w28o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
       "id": "56abbc6135",
       "title": "Why The AI Era Demands A Platform Approach",
       "summary": "Most South African organisations are already seeing a return on AI, with 71 per cent reporting gains in profitability, productivity...\nSource",
@@ -14004,40 +13948,6 @@
           "name": "BBC Africa",
           "tier": 1,
           "url": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "10f0b6fe66",
-      "title": "Ethiopians Get Dangote Shares They Paid For, Held in Nigeria for Now",
-      "summary": "Ethiopian investors have been allotted 39.96 million shares in the Dangote Petroleum Refinery’s initial public offering (IPO), estimated at close to 2.99 billion Br, after...",
-      "country": "NGA",
-      "category": "ECONOMIE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [
-        "ENERGY"
-      ],
-      "lang": "en",
-      "published": "2026-12-13T02:57:40+00:00",
-      "lead_source": {
-        "id": "addis-fort",
-        "name": "Addis Fortune",
-        "tier": 2,
-        "url": "https://addisfortune.news/ethiopians-get-dangote-shares-they-paid-for-held-in-nigeria-for-now"
-      },
-      "confirming_sources": [
-        {
-          "id": "addis-fort",
-          "name": "Addis Fortune",
-          "tier": 2,
-          "url": "https://addisfortune.news/ethiopians-get-dangote-shares-they-paid-for-held-in-nigeria-for-now"
         }
       ],
       "confirmation_count": 1
@@ -15102,38 +15012,6 @@
           "name": "AllAfrica · Maroc",
           "tier": 2,
           "url": "https://allafrica.com/stories/202611260258.html"
-        }
-      ],
-      "confirmation_count": 1
-    },
-    {
-      "id": "97afc1e215",
-      "title": "Senegal Reclaim 2025 Afcon Title",
-      "summary": "[Liberian Observer] In a dramatic ruling that upends the official record of African football, the Court of Arbitration for Sport (CAS) has upheld Senegal's appeal against the Confederation of African Football (CAF) and the Royal Moroccan Football Federation (FRMF), officially reinstating the Teranga Lions as champions of the 2025 Africa Cup of Nations (AFCON).",
-      "country": "SEN",
-      "category": "AUTRE",
-      "severity": 1,
-      "credibility": 2,
-      "verified": false,
-      "theme": null,
-      "legal_status": null,
-      "regulatory": false,
-      "fdi": false,
-      "sectors": [],
-      "lang": "fr",
-      "published": "2026-11-25T12:18:23+00:00",
-      "lead_source": {
-        "id": "aa-sen",
-        "name": "AllAfrica · Sénégal",
-        "tier": 2,
-        "url": "https://allafrica.com/stories/202611250324.html"
-      },
-      "confirming_sources": [
-        {
-          "id": "aa-sen",
-          "name": "AllAfrica · Sénégal",
-          "tier": 2,
-          "url": "https://allafrica.com/stories/202611250324.html"
         }
       ],
       "confirmation_count": 1
